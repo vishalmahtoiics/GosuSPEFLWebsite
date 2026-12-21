@@ -13,12 +13,11 @@ export const cHero = {
   eyebrow: "Career track · Esports coaching",
   headlineTop: "Start your career as",
   headlineGold: "an esports coach.",
-  sub: "Every server has one player who reads the game better than they play it. That read is a career skill. Fifteen sessions of real coaching craft: practice design, film review, and feedback that actually lands, closed out with a live coaching practicum and a certificate from India's government skills council.",
+  sub: "Every server has one player who reads the game better than they play it. That read is a career skill. Fifteen sessions of real coaching craft: practice design, film review, and feedback that actually lands, closed out with a live coaching practicum and an SPEFL-SC industry certificate.",
   ctaPrimary: "Join The Waitlist",
   ctaSecondary: "Explore Our Courses",
   lockup: ["Gosu x SPEFL", "Bharat Esports"],
-  priceShort: "₹10,000",
-  mrpShort: "₹15,000",
+  priceShort: "₹12,000",
 };
 
 // B. Credibility bar — five hard numbers.
@@ -39,7 +38,7 @@ export const cPain = {
     {
       title: "You see it, but you can't prove it",
       body: "Your reads are right, your calls land, and none of it exists on paper. No portfolio, no credential, no reason for a team to trust you over the next loud voice in Discord.",
-      fix: "You finish with a six-piece coaching portfolio, a scored live practicum, and a nationally accredited certificate. Evidence, instead of vibes.",
+      fix: "You finish with a six-piece coaching portfolio, a scored live practicum, and an SPEFL-SC industry certificate. Evidence, instead of vibes.",
     },
     {
       title: "Your feedback doesn't change anything",
@@ -185,7 +184,7 @@ export const cCert = {
     title: "Esports Coach · Foundation",
     lv: "Foundation",
     line: "Gosu Academy × SPEFL-SC. The first rung on India's coaching ladder.",
-    fine: "SPEFL-SC certified at launch. NSQF credit-alignment in progress.",
+    fine: "SPEFL-SC industry certificate · Co-awarded with Gosu Academy & BEF.",
   },
   // Specimen document rendered by <Certificate/>.
   doc: {
@@ -259,15 +258,12 @@ export const cProof = {
 export const cPrice = {
   kicker: "Enrol",
   title: "Turn your deep game sense into a certified career.",
-  mrp: "₹15,000",
   body:
-    "Lock in inaugural cohort pricing with flexible bank-side EMI options available. One payment, everything included for a nationally accredited coaching credential and a portfolio you can put in front of an academy or team. Inaugural cohorts are opening soon—join now to lock in priority access.",
+    "Lock in inaugural cohort pricing with flexible bank-side EMI options available. One payment, everything included for an SPEFL-SC industry coaching credential and a portfolio you can put in front of an academy or team. Inaugural cohorts are opening soon—join now to lock in priority access.",
   card: {
     title: "Esports Coach · Foundation",
-    mrp: "₹15,000",
-    amount: "₹10,000",
+    amount: "₹12,000",
     unit: "/ course",
-    discount: "Save ₹5,000 (33% off)",
     emi: "Bank-side EMI available via partner cards",
     statusBadge: "Coming Soon",
     includes: [
@@ -300,10 +296,10 @@ export const cParent = {
   kicker: "Show your parents",
   title: "It's a teaching job. With a certificate.",
   body:
-    "Coaching is the esports career families already understand: fixed hours, a written framework, and a credential issued with an accredited skills council (SPEFL-SC). The industry hires coaches, analysts, and mentors. That's steady work that doesn't depend on winning the pro lottery.",
+    "Coaching is the esports career families already understand: fixed hours, a written framework, and an industry credential issued with SPEFL-SC. The industry hires coaches, analysts, and mentors. That's steady work that doesn't depend on winning the pro lottery.",
   cta: "Coming Soon",
   points: [
-    "Nationally Accredited by SPEFL-SC, India's sports & fitness skills council",
+    "Official SPEFL-SC industry certificate (co-awarded with Gosu Academy & BEF)",
     "Assessed against a written framework mapped to real sport coaching (ICCE)",
     "Player welfare and safeguarding are graded competencies, not footnotes",
     "Flexible zero-interest EMI options with instant bank approval. Hindi & English cohorts.",
@@ -312,7 +308,7 @@ export const cParent = {
     seal: "SPEFL",
     title: "A credential, not a receipt",
     line: "Gosu Academy × SPEFL-SC, mapped toward India's national skills framework.",
-    fine: "NSQF credit-alignment in progress.",
+    fine: "Phase 1 professional industry credential.",
   },
 };
 
@@ -328,7 +324,7 @@ export const cFaq = [
   },
   {
     q: "What exactly is the certificate?",
-    a: "The Gosu Academy × SPEFL-SC Certified Esports Coach (Foundation), issued with India's apex esports skills council (SPEFL-SC) and mapped to the ICCE International Sport Coaching Framework. Full NSQF credit-alignment is in progress.",
+    a: "The Gosu Academy × SPEFL-SC Certified Esports Coach (Foundation) industry certificate, co-awarded by SPEFL-SC, Gosu Academy, and Bharat Esports Federation and mapped to the ICCE International Sport Coaching Framework.",
   },
   {
     q: "Will this get me a job?",
@@ -348,9 +344,9 @@ export const cFinal = {
     "Inaugural cohorts are opening soon. Join the waitlist to secure your priority enrollment, or explore our curriculum.",
   ctaPrimary: "Join The Waitlist",
   ctaSecondary: "Explore Our Courses",
-  note: "₹10,000 · Bank-side EMI available · Hindi & English · Online, live",
+  note: "₹12,000 · Bank-side EMI available · Hindi & English · Online, live",
   bg: "/coaching/final.webp",
 };
 
 export const cDisclaimer =
-  "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC certified at launch; NSQF credit-alignment in progress. Curriculum from the Gosu Academy Certified Esports Coach (Foundation) framework, mapped to the ICCE International Sport Coaching Framework. Hindi & English · Online, live. Imagery is AI-generated concept art — placeholder for launch photography.";
+  "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC industry certificate. Curriculum from the Gosu Academy Certified Esports Coach (Foundation) framework, mapped to the ICCE International Sport Coaching Framework. Hindi & English · Online, live. Imagery is AI-generated concept art — placeholder for launch photography.";

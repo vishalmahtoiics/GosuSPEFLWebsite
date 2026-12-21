@@ -1,12 +1,10 @@
 import { Link } from "react-router-dom";
 import GosuSpeflLockup from "./GosuSpeflLockup";
 import SocialLinks from "./SocialLinks";
-import { useRegisterModal } from "../context/RegisterModalContext";
+import { WAITLIST_FORM_URL } from "../lib/links";
 import "./seoFooter.css";
 
 export default function SeoFooter() {
-  const { openRegisterModal } = useRegisterModal();
-
   return (
     <footer className="seo-footer">
       {/* ── Pre-footer Action Banner ── */}
@@ -14,22 +12,23 @@ export default function SeoFooter() {
         <div className="seo-footer__banner-inner">
           <div className="seo-footer__banner-brand">
             GOSU <span>ACADEMY</span>
-            <span className="seo-footer__banner-badge">SPEFL-SC ACCREDITED</span>
+            <span className="seo-footer__banner-badge">SPEFL-SC CERTIFIED</span>
           </div>
           <h2 className="seo-footer__banner-title">
-            Start Your Esports Career Under India's National Framework.
+            Start Your Esports Career With Structured Industry Training.
           </h2>
           <p className="seo-footer__banner-sub">
             Inaugural cohort applications are open across Valorant, BGMI, Coaching, and Tournament Operations.
           </p>
           <div className="seo-footer__banner-actions">
-            <button
-              type="button"
+            <a
               className="c1-btn c1-btn--gold"
-              onClick={() => openRegisterModal()}
+              href={WAITLIST_FORM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
             >
               Join The Waitlist
-            </button>
+            </a>
             <a className="c1-btn c1-btn--ghost" href="#titles">
               Explore Our Courses
             </a>
@@ -49,13 +48,14 @@ export default function SeoFooter() {
               <li><Link className="seo-footer__link" to="/coaching">Esports Team Coaching & Strategy</Link></li>
               <li><Link className="seo-footer__link" to="/tournament-ops">Tournament Operations & Admin</Link></li>
               <li>
-                <button
-                  type="button"
+                <a
                   className="seo-footer__link-btn"
-                  onClick={() => openRegisterModal()}
+                  href={WAITLIST_FORM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
                   Priority Cohort Registration →
-                </button>
+                </a>
               </li>
             </ul>
           </div>
@@ -64,7 +64,7 @@ export default function SeoFooter() {
           <div className="seo-footer__col">
             <h3 className="seo-footer__col-title">Accreditation</h3>
             <ul className="seo-footer__list">
-              <li><a className="seo-footer__link" href="#certified">SPEFL-SC Recognized Certificate <span className="seo-footer__badge-pill">Govt</span></a></li>
+              <li><a className="seo-footer__link" href="#certified">SPEFL-SC Industry Certificate <span className="seo-footer__badge-pill">SPEFL-SC</span></a></li>
               <li><a className="seo-footer__link" href="#partnership">Bharat Esports Federation Alliance</a></li>
               <li><a className="seo-footer__link" href="#method">Real Tournament Capstone Portfolio</a></li>
               <li><a className="seo-footer__link" href="#certified">Decoupled from Real Money Gaming</a></li>

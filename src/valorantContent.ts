@@ -10,12 +10,11 @@ export const vHero = {
   // rendered word-by-word; the gold span is applied to the second line
   headlineTop: "The certified road",
   headlineGold: "to Radiant.",
-  sub: "India has the raw talent to compete with the world. What it's never had is a certified path to get there. Fifteen sessions of world-standard team tactics, graded against a national framework, with the federation's pipeline waiting at the top.",
+  sub: "India has the raw talent to compete with the world. What it's never had is a certified path to get there. Fifteen sessions of world-standard team tactics, graded against a structured competency framework, with the federation's pipeline waiting at the top.",
   ctaPrimary: "Join The Waitlist",
   ctaSecondary: "Explore Our Courses",
   lockup: ["Gosu x SPEFL", "Bharat Esports"],
-  priceShort: "₹10,000",
-  mrpShort: "₹15,000",
+  priceShort: "₹12,000",
 };
 
 // B. Credibility bar — five hard numbers.
@@ -179,7 +178,7 @@ export const vCert = {
     seal: "SPEFL",
     title: "Valorant Advanced · Certified",
     line: "Gosu Academy × SPEFL-SC. Skill Level 2 on the national ladder.",
-    fine: "SPEFL-SC certified at launch. NSQF credit-alignment in progress.",
+    fine: "SPEFL-SC industry certificate · Co-awarded with Gosu Academy & BEF.",
   },
   // Specimen document rendered by <Certificate/>.
   doc: {
@@ -304,15 +303,12 @@ export const vProof = {
 export const vPrice = {
   kicker: "Enrol",
   title: "Invest in your competitive breakthrough.",
-  mrp: "₹15,000",
   body:
     "Lock in inaugural cohort pricing with flexible bank-side EMI options available. Bring your full 5-player roster on the squad rate for maximum team savings. Less than 0.5% of Gosu students ever ask for a refund, and our inaugural cohorts are opening soon—join now to lock in priority access.",
   card: {
     title: "Valorant Advanced",
-    mrp: "₹15,000",
-    amount: "₹10,000",
+    amount: "₹12,000",
     unit: "/ season",
-    discount: "Save ₹5,000 (33% off)",
     emi: "Bank-side EMI available via partner cards",
     statusBadge: "Coming Soon",
     includes: [
@@ -326,10 +322,9 @@ export const vPrice = {
   squad: {
     tag: "Squad rate",
     title: "Enrol your 5-stack roster",
-    mrp: "₹75,000",
-    amount: "₹45,000",
+    amount: "₹50,000",
     unit: "/ squad (5 players)",
-    line: "Five players, one team price. Save ₹5,000 versus enrolling one by one (₹9,000/player).",
+    line: "Five players, one team price. Save ₹10,000 versus enrolling one by one (₹10,000/player).",
   },
   ctaPrimary: "Join The Waitlist",
   ctaSecondary: "Explore Our Courses",
@@ -338,12 +333,12 @@ export const vPrice = {
 // J. Parent mini-bridge.
 export const vParent = {
   kicker: "Show your parents",
-  title: "Fixed hours. Real coach. Nationally Accredited certificate.",
+  title: "Fixed hours. Real coach. SPEFL-SC industry certificate.",
   body:
-    "This is a fixed-schedule programme with a coach, weekly hours, and a nationally accredited certificate at the end, and Valorant skills sit inside a wider esports industry that hires coaches, analysts, and organisers, not only players.",
+    "This is a fixed-schedule programme with a coach, weekly hours, and an SPEFL-SC industry certificate at the end, and Valorant skills sit inside a wider esports industry that hires coaches, analysts, and organisers, not only players.",
   cta: "Coming Soon",
   points: [
-    "Nationally Accredited by SPEFL-SC, India's sports & fitness skills council",
+    "Official SPEFL-SC industry certificate (co-awarded with Gosu Academy & BEF)",
     "Fixed weekly hours and a named coach who reports on progress",
     "Career paths beyond playing: coaching, analysis, and event operations",
     "Flexible zero-interest EMI options with instant bank approval. Hindi & English cohorts.",
@@ -352,7 +347,7 @@ export const vParent = {
     seal: "SPEFL",
     title: "A credential, not a receipt",
     line: "Gosu Academy × SPEFL-SC, mapped toward India's national skills framework.",
-    fine: "NSQF credit-alignment in progress.",
+    fine: "Phase 1 professional industry credential.",
   },
 };
 
@@ -368,7 +363,7 @@ export const vFaq = [
   },
   {
     q: "What exactly is the certificate?",
-    a: "The Gosu Academy × SPEFL-SC Valorant Advanced certificate, issued with India's apex esports skills council (SPEFL-SC), mapped toward the national skills framework. Full NSQF credit-alignment is in progress.",
+    a: "The Gosu Academy × SPEFL-SC Valorant Advanced industry certificate, co-awarded by SPEFL-SC, Gosu Academy, and Bharat Esports Federation against seven written competencies.",
   },
   {
     q: "Is it live or recorded?",
@@ -393,4 +388,4 @@ export const vFinal = {
 };
 
 export const vDisclaimer =
-  "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC certified at launch; NSQF credit-alignment in progress. Curriculum from the Gosu Academy Valorant Advanced framework. Hindi & English · India-region servers. Agent and map art © Riot Games — placeholder for design.";
+  "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC industry certificate. Curriculum from the Gosu Academy Valorant Advanced framework. Hindi & English · India-region servers. Agent and map art © Riot Games — placeholder for design.";

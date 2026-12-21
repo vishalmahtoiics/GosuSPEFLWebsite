@@ -14,8 +14,7 @@ import TiltCard from "../../components/fx/TiltCard";
 import ScrambleText from "../../components/fx/ScrambleText";
 import Certificate from "../../components/Certificate";
 import "../../components/fx/fx.css";
-import { CheckoutProvider, useCheckoutPanel } from "../../checkout/CheckoutContext";
-import { DISCORD_URL, INSTAGRAM_URL } from "../../lib/links";
+import { DISCORD_URL, INSTAGRAM_URL, WAITLIST_FORM_URL } from "../../lib/links";
 import * as VC from "../../valorantContent";
 import { useI18n, useLocalized, LangToggle } from "../../i18n";
 import "./shared.css";
@@ -26,16 +25,11 @@ gsap.registerPlugin(ScrollTrigger);
 export default function ValorantA() {
   // key on language so GSAP re-inits cleanly against the translated DOM
   const { lang } = useI18n();
-  return (
-    <CheckoutProvider>
-      <ValorantAContent key={lang} />
-    </CheckoutProvider>
-  );
+  return <ValorantAContent key={lang} />;
 }
 
 function ValorantAContent() {
   const root = useRef<HTMLDivElement>(null);
-  const { open } = useCheckoutPanel();
   const { t: tr } = useI18n();
   const {
     vHero,
@@ -199,13 +193,14 @@ function ValorantAContent() {
           <SocialLinks variant="nav" />
           <LangToggle />
           <Magnet padding={44} strength={4}>
-            <button
-              type="button"
+            <a
               className="vbtn vbtn--red vbtn--sm"
-              onClick={() => open("valorant")}
+              href={WAITLIST_FORM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
             >
               Join The Waitlist
-            </button>
+            </a>
           </Magnet>
         </div>
       </header>
@@ -235,13 +230,14 @@ function ValorantAContent() {
           <p className="va-hero__sub">{vHero.sub}</p>
           <div className="va-hero__cta">
             <Magnet padding={70} strength={3}>
-              <button
-                type="button"
+              <a
                 className="vbtn vbtn--red vbtn--lg"
-                onClick={() => open("valorant")}
+                href={WAITLIST_FORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 {vHero.ctaPrimary}
-              </button>
+              </a>
             </Magnet>
             <Magnet padding={60} strength={4}>
               <Link className="vbtn vbtn--ghost vbtn--lg" to="/#titles">
@@ -251,7 +247,7 @@ function ValorantAContent() {
           </div>
           <div className="va-hero__lockup">
             <span className="vlockup">
-              {tr("Certified by")} <b>SPEFL-SC (Nationally Accredited)</b> <i>×</i> <b>Bharat Esports Federation</b> <i>×</i>{" "}
+              {tr("Certified by")} <b>SPEFL-SC (Sector Skill Council)</b> <i>×</i> <b>Bharat Esports Federation</b> <i>×</i>{" "}
               <b>Gosu Academy</b>
             </span>
           </div>
@@ -515,13 +511,14 @@ function ValorantAContent() {
             <p className="va-lead">{vPrice.body}</p>
             <div className="va-price__cta">
               <Magnet padding={70} strength={3}>
-                <button
-                  type="button"
+                <a
                   className="vbtn vbtn--red vbtn--lg"
-                  onClick={() => open("valorant")}
+                  href={WAITLIST_FORM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
                   {vPrice.ctaPrimary}
-                </button>
+                </a>
               </Magnet>
               <Magnet padding={60} strength={4}>
                 <a className="vbtn vbtn--ghost vbtn--lg" href={DISCORD_URL} target="_blank" rel="noopener noreferrer">
@@ -535,11 +532,7 @@ function ValorantAContent() {
               <span className="va-price__cardglow" aria-hidden />
               <h4>{vPrice.card.title}</h4>
               <div className="va-price__amt">
-                <div className="va-price__badge-row">
-                  <span className="va-price__badge">{vPrice.card.discount}</span>
-                </div>
                 <div className="va-price__compare">
-                  <del className="va-price__mrp">{vPrice.card.mrp}</del>
                   <div className="va-price__current">
                     {vPrice.card.amount}
                     <small>{vPrice.card.unit}</small>
@@ -562,19 +555,19 @@ function ValorantAContent() {
             <p>{vPrice.squad.line}</p>
           </div>
           <div className="bg-squad__pricing">
-            <del className="bg-squad__mrp">{vPrice.squad.mrp}</del>
             <span className="bg-squad__amt">
               {vPrice.squad.amount}
               <small>{vPrice.squad.unit}</small>
             </span>
           </div>
-          <button
-            type="button"
+          <a
             className="vbtn vbtn--red vbtn--sm bg-squad__cta"
-            onClick={() => open("valorant-squad")}
+            href={WAITLIST_FORM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
           >
             {tr("Enroll roster")}
-          </button>
+          </a>
         </div>
       </section>
 
@@ -664,13 +657,14 @@ function ValorantAContent() {
           <p className="va-lead">{vFinal.body}</p>
           <div className="va-final__cta">
             <Magnet padding={80} strength={2.6}>
-              <button
-                type="button"
+              <a
                 className="vbtn vbtn--red vbtn--lg"
-                onClick={() => open("valorant")}
+                href={WAITLIST_FORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 {vFinal.ctaPrimary}
-              </button>
+              </a>
             </Magnet>
             <Magnet padding={70} strength={3.4}>
               <Link className="vbtn vbtn--ghost vbtn--lg" to="/#titles">

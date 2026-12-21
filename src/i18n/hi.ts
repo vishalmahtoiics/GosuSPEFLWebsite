@@ -49,11 +49,11 @@ export const hi: Record<string, string> = {
   "View the course": "कोर्स देखें",
 
   // ── Homepage: hero + nav + titles intro ───────────────────────────────
-  "India's first government-certified esports academy":
-    "भारत की पहली सरकार-प्रमाणित esports अकादमी",
+  "India's SPEFL-SC industry-certified esports academy":
+    "भारत की SPEFL-SC इंडस्ट्री-सर्टिफ़ाइड esports अकादमी",
   "Make esports your career.": "esports को बनाओ अपना करियर।",
-  "World-class esports training, now certified by SPEFL-SC, India's government skills council. We turn esports passion and skill into recognised, paid professionals, and put India on the map of world esports.":
-    "वर्ल्ड-क्लास esports ट्रेनिंग, अब SPEFL-SC — भारत की सरकारी स्किल्स काउंसिल — से प्रमाणित। हम esports के जुनून और स्किल को मान्यता-प्राप्त, सैलरी पाने वाले प्रोफेशनल्स में बदलते हैं, और भारत को वर्ल्ड esports के नक्शे पर लाते हैं।",
+  "World-class esports training, with an official SPEFL-SC industry certificate co-awarded with Gosu Academy and Bharat Esports Federation. We turn esports passion and skill into structured, career-ready professionals, and put India on the map of world esports.":
+    "वर्ल्ड-क्लास esports ट्रेनिंग, SPEFL-SC, Gosu Academy और Bharat Esports Federation द्वारा सह-प्रदत्त आधिकारिक इंडस्ट्री सर्टिफिकेट के साथ। हम esports के जुनून और स्किल को स्ट्रक्चर्ड, करियर-रेडी प्रोफेशनल्स में बदलते हैं, और भारत को वर्ल्ड esports के नक्शे पर लाते हैं।",
   "Find your path": "अपना रास्ता चुनें",
   "Book a free assessment": "फ्री असेसमेंट बुक करें",
   "The Tracks": "द ट्रैक्स",
@@ -100,12 +100,12 @@ export const hi: Record<string, string> = {
   // ── Homepage: partnership ─────────────────────────────────────────────
   "Why this is different": "यह अलग क्यों है",
   "The only academy backed by all three.": "इकलौती अकादमी, जिसके पीछे तीनों का साथ है।",
-  "Anyone can post coaching clips. Nobody else can put a global academy, a government skills council, and the national esports federation on the same certificate.":
-    "कोचिंग क्लिप्स कोई भी पोस्ट कर सकता है। लेकिन एक ग्लोबल अकादमी, एक सरकारी स्किल्स काउंसिल और नेशनल esports फेडरेशन — तीनों को एक ही सर्टिफिकेट पर और कोई नहीं ला सकता।",
+  "Anyone can post coaching clips. Nobody else can put a global academy, a sector skill council, and the national esports federation on the same certificate.":
+    "कोचिंग क्लिप्स कोई भी पोस्ट कर सकता है। लेकिन एक ग्लोबल अकादमी, एक सेक्टर स्किल काउंसिल और नेशनल esports फेडरेशन — तीनों को एक ही सर्टिफिकेट पर और कोई नहीं ला सकता।",
   "The world-class coaching. 28,000+ players trained across 12+ countries, the same coaches behind ranked players and pro rosters worldwide, now teaching in India.":
     "वर्ल्ड-क्लास कोचिंग। 12+ देशों में 28,000+ प्लेयर्स को ट्रेन किया — दुनिया भर के रैंक्ड प्लेयर्स और प्रो रोस्टर्स के पीछे रहे वही कोच, अब भारत में सिखा रहे हैं।",
-  "The government credential. India's sports & esports skills council. Your training maps to a recognised national skills standard, not just a course-completion badge.":
-    "सरकारी क्रेडेंशियल। भारत की स्पोर्ट्स और esports स्किल्स काउंसिल। आपकी ट्रेनिंग एक मान्यता-प्राप्त नेशनल स्किल्स स्टैंडर्ड से जुड़ती है — सिर्फ़ कोर्स-कंप्लीशन बैज नहीं।",
+  "The industry credential. SPEFL-SC (MSDE & NSDC) sports sector skill council. Your training maps to structured competency benchmarks, not just a course-completion badge.":
+    "इंडस्ट्री क्रेडेंशियल। SPEFL-SC (MSDE & NSDC) स्पोर्ट्स सेक्टर स्किल काउंसिल। आपकी ट्रेनिंग स्ट्रक्चर्ड कॉम्पिटेंसी बेंचमार्क्स से जुड़ती है — सिर्फ़ कोर्स-कंप्लीशन बैज नहीं।",
   "The pathway. A direct line to national qualifiers, selection camps, and the circuits where careers actually start.":
     "आपका रास्ता। नेशनल क्वालिफ़ायर्स, सिलेक्शन कैंप्स और उन सर्किट्स तक सीधी पहुँच, जहाँ से करियर असल में शुरू होते हैं।",
 
@@ -208,8 +208,8 @@ export const hi: Record<string, string> = {
   "A credential, not a receipt": "एक क्रेडेंशियल, रसीद नहीं",
   "Finish a track and earn a co-branded Gosu Academy × SPEFL-SC certificate, mapped toward India's national skills framework. It's structured training toward a credential the country recognises, not screen time.":
     "कोई ट्रैक पूरा करें और एक को-ब्रांडेड Gosu Academy × SPEFL-SC सर्टिफिकेट पाएँ, जो भारत के नेशनल स्किल्स फ्रेमवर्क से जुड़ा है। यह देश की मान्यता वाले क्रेडेंशियल की तरफ़ स्ट्रक्चर्ड ट्रेनिंग है — बस स्क्रीन टाइम नहीं।",
-  "SPEFL-SC certified": "SPEFL-SC सर्टिफ़ाइड",
-  "NSQF alignment in progress": "NSQF अलाइनमेंट जारी है",
+  "SPEFL-SC industry certificate": "SPEFL-SC इंडस्ट्री सर्टिफिकेट",
+  "75% practical training": "75% प्रैक्टिकल ट्रेनिंग",
   "Bharat Esports backed": "Bharat Esports का समर्थन",
 
   // ── Homepage: final CTA ───────────────────────────────────────────────
@@ -223,25 +223,15 @@ export const hi: Record<string, string> = {
   // ── Homepage: parent bridge ───────────────────────────────────────────
   "For parents": "पेरेंट्स के लिए",
   "Is this a real future?": "क्या यह एक असली भविष्य है?",
-  "Fair question. Here's the honest answer: esports in India now has a government skills council, national qualifiers, and an industry that hires for far more than just players. This isn't screen time. It's structured training toward a credential the country recognises.":
-    "वाजिब सवाल है। सीधा जवाब यह है: भारत में esports के पास अब एक सरकारी स्किल्स काउंसिल, नेशनल क्वालिफ़ायर्स और एक ऐसी इंडस्ट्री है जो सिर्फ़ प्लेयर्स से कहीं ज़्यादा के लिए हायर करती है। यह स्क्रीन टाइम नहीं है। यह देश की मान्यता वाले क्रेडेंशियल की तरफ़ स्ट्रक्चर्ड ट्रेनिंग है।",
-  "Certified by SPEFL-SC, India's government skills council":
-    "SPEFL-SC — भारत की सरकारी स्किल्स काउंसिल — से सर्टिफ़ाइड",
-  "Fixed weekly hours and a coach who reports on progress":
-    "तय वीकली घंटे और एक कोच जो प्रोग्रेस की रिपोर्ट देता है",
-  "Career paths beyond playing: 28+ esports careers in coaching, analysis, event operations, and more":
-    "खेलने से आगे के करियर रास्ते: कोचिंग, एनालिसिस, इवेंट ऑपरेशंस और बहुत कुछ में 28+ esports करियर",
-  "Pay in monthly instalments (EMI). Hindi or English.":
-    "मंथली किस्तों (EMI) में पेमेंट करें। हिंदी या अंग्रेज़ी।",
-  "Nationally Accredited by SPEFL-SC, India's sports & fitness skills council":
-    "SPEFL-SC — भारत की स्पोर्ट्स और फिटनेस स्किल्स काउंसिल — द्वारा राष्ट्रीय स्तर पर मान्यता प्राप्त",
-  "Fair question. Here's the honest answer: esports in India now has an apex skilling council, national qualifiers, and an industry that hires for far more than just players. This isn't screen time. It's structured vocational education toward a nationally accredited credential.":
-    "वाजिब सवाल है। सीधा जवाब यह है: भारत में esports के पास अब एक शीर्ष स्किल्स काउंसिल, नेशनल क्वालिफ़ायर्स और एक ऐसी इंडस्ट्री है जो सिर्फ़ प्लेयर्स से कहीं ज़्यादा के लिए हायर करती है। यह स्क्रीन टाइम नहीं है। यह राष्ट्रीय स्तर पर मान्यता प्राप्त क्रेडेंशियल की तरफ़ स्ट्रक्चर्ड वोकेशनल एजुकेशन है।",
-  "Fixed weekly hours and an accredited coach who reports on progress":
-    "तय वीकली घंटे और एक मान्यता प्राप्त कोच जो प्रोग्रेस की रिपोर्ट देता है",
-  "Fixed hours. Real coach. Nationally Accredited certificate.":
-    "तय घंटे। असली कोच। राष्ट्रीय स्तर पर मान्यता प्राप्त सर्टिफिकेट।",
-  "Nationally Accredited": "राष्ट्रीय स्तर पर मान्यता प्राप्त",
+  "Official SPEFL-SC industry certificate (co-awarded with Gosu Academy & BEF)":
+    "आधिकारिक SPEFL-SC इंडस्ट्री सर्टिफिकेट (Gosu Academy और BEF के साथ सह-प्रदत्त)",
+  "SPEFL-SC industry certificate, co-awarded with Gosu Academy & Bharat Esports Federation":
+    "SPEFL-SC इंडस्ट्री सर्टिफिकेट, Gosu Academy और Bharat Esports Federation के साथ सह-प्रदत्त",
+  "Fixed hours. Real coach. SPEFL-SC industry certificate.":
+    "तय घंटे। असली कोच। SPEFL-SC इंडस्ट्री सर्टिफिकेट।",
+  "Industry Certified": "इंडस्ट्री सर्टिफ़ाइड",
+  "6-piece coaching portfolio": "6-पीस कोचिंग पोर्टफोलियो",
+  "SPEFL-SC (Sector Skill Council)": "SPEFL-SC (सेक्टर स्किल काउंसिल)",
   "Pedagogy": "पेडागोगी",
   "Accreditation": "मान्यता",
   "Tuition & Fee": "ट्यूशन और फ़ीस",
@@ -251,8 +241,8 @@ export const hi: Record<string, string> = {
 
   // ── Homepage: pricing section chrome + programs ───────────────────────
   "One national price. EMI on every track.": "एक नेशनल प्राइस। हर ट्रैक पर EMI।",
-  "All tracks standard MRP ₹15,000, discounted to ₹10,000. Squad packages available for competitive rosters.":
-    "सभी ट्रैक का स्टैंडर्ड MRP ₹15,000, छूट के साथ ₹10,000। प्रतिस्पर्धी टीमों के लिए स्क्वाड पैकेज उपलब्ध।",
+  "All tracks standard price ₹12,000. Squad packages available for competitive rosters.":
+    "सभी ट्रैक की कीमत ₹12,000। प्रतिस्पर्धी टीमों के लिए स्क्वाड पैकेज उपलब्ध।",
   "The ones parents actually ask.": "वो सवाल जो पेरेंट्स असल में पूछते हैं।",
   "A certified competitive season, the road to Radiant.":
     "एक सर्टिफ़ाइड कॉम्पिटिटिव सीज़न — Radiant तक का रास्ता।",
@@ -269,10 +259,10 @@ export const hi: Record<string, string> = {
   "Live coaching practicum, scored": "लाइव कोचिंग प्रैक्टिकम, स्कोर किया गया",
   "Run a real event during the course": "कोर्स के दौरान एक असली इवेंट चलाएँ",
   "A portfolio piece to show": "दिखाने के लिए एक पोर्टफोलियो पीस",
-  "₹15,000 · EMI": "₹15,000 · EMI",
+  "₹12,000 · EMI": "₹12,000 · EMI",
   "Squad rate available": "स्क्वाड रेट उपलब्ध",
-  "Squad (5 players): ₹40,000": "स्क्वाड (5 खिलाड़ी): ₹40,000",
-  "Squad (4 players): ₹32,000": "स्क्वाड (4 खिलाड़ी): ₹32,000",
+  "Squad (5 players): ₹50,000": "स्क्वाड (5 खिलाड़ी): ₹50,000",
+  "Squad (4 players): ₹40,000": "स्क्वाड (4 खिलाड़ी): ₹40,000",
   "Squad rate available (5 players)": "स्क्वाड दर उपलब्ध (5 खिलाड़ी)",
   "Squad rate available (4 players)": "स्क्वाड दर उपलब्ध (4 खिलाड़ी)",
   "₹4,000 · one-time": "₹4,000 · एक बार",
@@ -283,8 +273,8 @@ export const hi: Record<string, string> = {
   "For a small few, as a pro player, and for far more, in the industry around it: coaching, analysis, broadcast, and event operations. We certify both paths, and we're honest that going pro is hard. The credential holds value either way.":
     "कुछ गिने-चुने लोगों के लिए, प्रो प्लेयर के तौर पर; और कहीं ज़्यादा लोगों के लिए, इसके आस-पास की इंडस्ट्री में: कोचिंग, एनालिसिस, ब्रॉडकास्ट और इवेंट ऑपरेशंस। हम दोनों रास्तों को सर्टिफ़ाई करते हैं, और साफ़ कहते हैं कि प्रो बनना मुश्किल है। क्रेडेंशियल की वैल्यू दोनों ही सूरत में बनी रहती है।",
   "What is the certificate actually worth?": "सर्टिफिकेट की असल में क्या वैल्यू है?",
-  "It's issued by SPEFL-SC, India's government sports & esports skills council, and maps toward the national skills framework. It's proof you trained and were assessed to a recognised standard. Full NSQF credit-alignment is in progress.":
-    "यह SPEFL-SC — भारत की सरकारी स्पोर्ट्स और esports स्किल्स काउंसिल — जारी करती है, और यह नेशनल स्किल्स फ्रेमवर्क से जुड़ता है। यह इस बात का सबूत है कि आपने एक मान्यता-प्राप्त स्टैंडर्ड तक ट्रेनिंग ली और असेस हुए। पूरा NSQF क्रेडिट-अलाइनमेंट जारी है।",
+  "It's an official SPEFL-SC industry certificate, co-awarded by SPEFL-SC (Sports, Physical Education, Fitness & Leisure Skills Council), Gosu Academy, and Bharat Esports Federation. It proves you trained and were assessed against structured competency benchmarks.":
+    "यह एक आधिकारिक SPEFL-SC इंडस्ट्री सर्टिफिकेट है, जिसे SPEFL-SC (Sports, Physical Education, Fitness & Leisure Skills Council), Gosu Academy और Bharat Esports Federation मिलकर देते हैं। यह साबित करता है कि आपने स्ट्रक्चर्ड कॉम्पिटेंसी बेंचमार्क्स पर ट्रेनिंग और असेसमेंट पूरा किया है।",
   "Is it safe and structured?": "क्या यह सुरक्षित और स्ट्रक्चर्ड है?",
   "Fixed weekly hours, a named coach, India-region servers, and progress reports. You always know what your time is going toward.":
     "तय वीकली घंटे, एक नामित कोच, भारत-रीजन सर्वर और प्रोग्रेस रिपोर्ट्स। आपको हमेशा पता रहता है कि आपका समय किस काम आ रहा है।",
@@ -310,17 +300,9 @@ export const hi: Record<string, string> = {
   "Enrol": "एनरोल करें",
   "Enroll now": "अभी एनरोल करें",
   "Show your parents": "अपने पेरेंट्स को दिखाएँ",
-  "Fixed hours. Real coach. Govt certificate.": "तय घंटे। असली कोच। सरकारी सर्टिफिकेट।",
-  "Fixed weekly hours and a named coach who reports on progress":
-    "तय वीकली घंटे और एक नामित कोच जो प्रोग्रेस की रिपोर्ट देता है",
-  "Career paths beyond playing: coaching, analysis, and event operations":
-    "खेलने से आगे के करियर रास्ते: कोचिंग, एनालिसिस और इवेंट ऑपरेशंस",
-  "Pay monthly on EMI. Hindi or English.": "EMI पर मंथली पेमेंट। हिंदी या अंग्रेज़ी।",
-  "Gosu Academy × SPEFL-SC, mapped toward India's national skills framework.":
-    "Gosu Academy × SPEFL-SC, भारत के नेशनल स्किल्स फ्रेमवर्क से जुड़ा।",
-  "NSQF credit-alignment in progress.": "NSQF क्रेडिट-अलाइनमेंट जारी है।",
-  "SPEFL-SC certified at launch. NSQF credit-alignment in progress.":
-    "लॉन्च पर SPEFL-SC सर्टिफ़ाइड। NSQF क्रेडिट-अलाइनमेंट जारी है।",
+  "Phase 1 professional industry credential.": "फ़ेज़ 1 प्रोफेशनल इंडस्ट्री क्रेडेंशियल।",
+  "SPEFL-SC industry certificate · Co-awarded with Gosu Academy & BEF.":
+    "SPEFL-SC इंडस्ट्री सर्टिफिकेट · Gosu Academy और BEF के साथ सह-प्रदत्त।",
   "Gosu Academy × SPEFL-SC. Skill Level 2 on the national ladder.":
     "Gosu Academy × SPEFL-SC. नेशनल लैडर पर स्किल लेवल 2।",
   "Book the free call first": "पहले फ्री कॉल बुक करें",
@@ -377,8 +359,8 @@ export const hi: Record<string, string> = {
   "Valorant · India's road to the world stage": "Valorant · भारत का वर्ल्ड स्टेज तक का रास्ता",
   "The certified road": "सर्टिफ़ाइड रास्ता",
   "to Radiant.": "Radiant तक।",
-  "India has the raw talent to compete with the world. What it's never had is a certified path to get there. Fifteen sessions of world-standard team tactics, graded against a national framework, with the federation's pipeline waiting at the top.":
-    "भारत में दुनिया से टक्कर लेने का कच्चा टैलेंट है। जो कभी नहीं रहा, वो है वहाँ तक पहुँचने का एक सर्टिफ़ाइड रास्ता। वर्ल्ड-स्टैंडर्ड टीम टैक्टिक्स के पंद्रह सेशन, एक नेशनल फ्रेमवर्क पर ग्रेडेड, और ऊपर फेडरेशन की पाइपलाइन इंतज़ार करती हुई।",
+  "India has the raw talent to compete with the world. What it's never had is a certified path to get there. Fifteen sessions of world-standard team tactics, graded against a structured competency framework, with the federation's pipeline waiting at the top.":
+    "भारत में दुनिया से टक्कर लेने का कच्चा टैलेंट है। जो कभी नहीं रहा, वो है वहाँ तक पहुँचने का एक सर्टिफ़ाइड रास्ता। वर्ल्ड-स्टैंडर्ड टीम टैक्टिक्स के पंद्रह सेशन, एक स्ट्रक्चर्ड कॉम्पिटेंसी फ्रेमवर्क पर ग्रेडेड, और ऊपर फेडरेशन की पाइपलाइन इंतज़ार करती हुई।",
   "Enroll for ₹15,000": "₹15,000 में एनरोल करें",
   "Join the free Valorant cup": "फ्री Valorant कप जॉइन करें",
   "Why you're hardstuck": "आप हार्डस्टक क्यों हैं",
@@ -448,8 +430,6 @@ export const hi: Record<string, string> = {
   "A graded 5v5 against a comparable-rank opponent, with a report that feeds the national federation's pipeline.":
     "बराबर रैंक के विरोधी के ख़िलाफ़ एक ग्रेडेड 5v5, जिसकी रिपोर्ट नेशनल फेडरेशन की पाइपलाइन में जाती है।",
   "A credential, and the game to back it.": "एक क्रेडेंशियल, और उसे साबित करने वाला गेम।",
-  "Clear the benchmarks and the final Showcase, and you earn the Gosu Academy × SPEFL-SC Valorant Advanced certificate, issued by India's government skills council and mapped toward the national skills framework. It's proof you trained and were assessed to a real standard, not a participation badge.":
-    "बेंचमार्क और फ़ाइनल Showcase क्लियर करें, और आप Gosu Academy × SPEFL-SC Valorant Advanced सर्टिफिकेट पाते हैं — भारत की सरकारी स्किल्स काउंसिल से जारी और नेशनल स्किल्स फ्रेमवर्क से जुड़ा। यह इस बात का सबूत है कि आपने एक असली स्टैंडर्ड तक ट्रेनिंग ली और असेस हुए — कोई पार्टिसिपेशन बैज नहीं।",
   "You also leave with a documented set of team executes, a self-analysis habit built on VOD review, and a graded performance report you can show an org.":
     "साथ ही आप टीम एग्ज़ीक्यूट्स का एक डॉक्युमेंटेड सेट, VOD रिव्यू पर बनी सेल्फ़-एनालिसिस की आदत, और एक ग्रेडेड परफ़ॉर्मेंस रिपोर्ट लेकर जाते हैं जिसे आप किसी ऑर्ग को दिखा सकते हैं।",
   "Valorant Advanced · Certified": "Valorant Advanced · सर्टिफ़ाइड",
@@ -499,8 +479,8 @@ export const hi: Record<string, string> = {
     "रैंक्ड लैडर तेज़ी से चढ़े और EWC Academy टूर्नामेंट में तीसरा स्थान पाया, साथ ही अपने आस-पास के प्लेयर्स को भी बेहतर बनाया।",
   "Real Gosu Academy Valorant alumni. India's first cohorts start now.":
     "असली Gosu Academy Valorant एलुमनाई। भारत के पहले कोहॉर्ट अभी शुरू हो रहे हैं।",
-  "This is a fixed-schedule programme with a coach, weekly hours, and a nationally accredited certificate at the end, and Valorant skills sit inside a wider esports industry that hires coaches, analysts, and organisers, not only players.":
-    "यह एक तय-शेड्यूल प्रोग्राम है जिसमें एक कोच, वीकली घंटे और आख़िर में एक राष्ट्रीय स्तर पर मान्यता प्राप्त सर्टिफिकेट है, और Valorant स्किल्स एक बड़ी esports इंडस्ट्री का हिस्सा हैं जो सिर्फ़ प्लेयर्स नहीं — कोच, एनालिस्ट और ऑर्गनाइज़र भी हायर करती है।",
+  "This is a fixed-schedule programme with a coach, weekly hours, and an SPEFL-SC industry certificate at the end, and Valorant skills sit inside a wider esports industry that hires coaches, analysts, and organisers, not only players.":
+    "यह एक तय-शेड्यूल प्रोग्राम है जिसमें एक कोच, वीकली घंटे और आख़िर में एक SPEFL-SC इंडस्ट्री सर्टिफिकेट है, और Valorant स्किल्स एक बड़ी esports इंडस्ट्री का हिस्सा हैं जो सिर्फ़ प्लेयर्स नहीं — कोच, एनालिस्ट और ऑर्गनाइज़र भी हायर करती है।",
   "What rank is this for?": "यह किस रैंक के लिए है?",
   "We run separate cohorts by skill level, so you train with players around your rank instead of being dropped into a mismatch. Tell us where you're at on the free assessment and we'll place you in the right one. Newer to the game? Start in the free cup and Foundation resources first.":
     "हम स्किल लेवल के हिसाब से अलग-अलग कोहॉर्ट चलाते हैं, ताकि आप अपनी रैंक के आस-पास के प्लेयर्स के साथ ट्रेन करें, किसी मिसमैच में न फँसें। फ्री असेसमेंट पर हमें बताएँ कि आप कहाँ हैं और हम आपको सही कोहॉर्ट में रखेंगे। गेम में नए हैं? पहले फ्री कप और Foundation रिसोर्सेज़ से शुरू करें।",
@@ -508,8 +488,8 @@ export const hi: Record<string, string> = {
   "No. You can enrol solo and we place you with a cohort, or bring your own five. The Showcase runs 5v5 against a comparable-rank opponent.":
     "नहीं। आप अकेले एनरोल कर सकते हैं और हम आपको एक कोहॉर्ट के साथ रखते हैं, या अपने पाँच लाएँ। Showcase बराबर रैंक के विरोधी के ख़िलाफ़ 5v5 चलता है।",
   "What exactly is the certificate?": "सर्टिफिकेट असल में है क्या?",
-  "The Gosu Academy × SPEFL-SC Valorant Advanced certificate, issued by India's government esports skills council, mapped toward the national skills framework. Full NSQF credit-alignment is in progress.":
-    "Gosu Academy × SPEFL-SC Valorant Advanced सर्टिफिकेट, भारत की सरकारी esports स्किल्स काउंसिल से जारी, नेशनल स्किल्स फ्रेमवर्क से जुड़ा। पूरा NSQF क्रेडिट-अलाइनमेंट जारी है।",
+  "The Gosu Academy × SPEFL-SC Valorant Advanced industry certificate, co-awarded by SPEFL-SC, Gosu Academy, and Bharat Esports Federation against seven written competencies.":
+    "Gosu Academy × SPEFL-SC Valorant Advanced इंडस्ट्री सर्टिफिकेट, सात लिखित कॉम्पिटेंसीज़ पर SPEFL-SC, Gosu Academy और Bharat Esports Federation द्वारा सह-प्रदत्त।",
   "Is it live or recorded?": "यह लाइव है या रिकॉर्डेड?",
   "Live. 15 sessions of two hours each, more than half spent in scrims, drills, and review of your own VODs.":
     "लाइव। दो-दो घंटे के 15 सेशन, जिनका आधे से ज़्यादा हिस्सा स्क्रिम्स, ड्रिल्स और आपके अपने VODs के रिव्यू में जाता है।",
@@ -519,8 +499,8 @@ export const hi: Record<string, string> = {
     "अगले कोहॉर्ट में एनरोल करें, या फ्री वीकली Valorant कप में हाथ आज़माएँ। किसी भी तरह, महसूस करें कि कोच होकर खेलना कैसा लगता है।",
   "EMI available · Hindi & English · India-region servers":
     "EMI उपलब्ध · हिंदी और अंग्रेज़ी · भारत-रीजन सर्वर",
-  "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC certified at launch; NSQF credit-alignment in progress. Curriculum from the Gosu Academy Valorant Advanced framework. Hindi & English · India-region servers. Agent and map art © Riot Games — placeholder for design.":
-    "Gosu Academy × SPEFL-SC × Bharat Esports. लॉन्च पर SPEFL-SC सर्टिफ़ाइड; NSQF क्रेडिट-अलाइनमेंट जारी है। करिकुलम Gosu Academy Valorant Advanced फ्रेमवर्क से। हिंदी और अंग्रेज़ी · भारत-रीजन सर्वर। एजेंट और मैप आर्ट © Riot Games — डिज़ाइन के लिए प्लेसहोल्डर।",
+  "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC industry certificate. Curriculum from the Gosu Academy Valorant Advanced framework. Hindi & English · India-region servers. Agent and map art © Riot Games — placeholder for design.":
+    "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC इंडस्ट्री सर्टिफिकेट। करिकुलम Gosu Academy Valorant Advanced फ्रेमवर्क से। हिंदी और अंग्रेज़ी · भारत-रीजन सर्वर। एजेंट और मैप आर्ट © Riot Games — डिज़ाइन के लिए प्लेसहोल्डर।",
 
   // ── Checkout return (Thanks) ──────────────────────────────────────────
   "One moment": "एक पल",
@@ -584,8 +564,8 @@ export const hi: Record<string, string> = {
   "BGMI · India's road to the world stage": "BGMI · भारत का वर्ल्ड स्टेज तक का रास्ता",
   "Become a professional": "एक प्रोफेशनल बनो",
   "BGMI player.": "BGMI प्लेयर।",
-  "India has one of the deepest BGMI talent pools on earth. What it's never had is a certified path from ranked lobbies to a real roster. Fifteen sessions of tournament-grade squad play, graded against a national framework, with the federation's pipeline waiting at the top.":
-    "भारत में धरती के सबसे गहरे BGMI टैलेंट पूल्स में से एक है। जो कभी नहीं रहा, वो है रैंक्ड लॉबीज़ से एक असली रोस्टर तक का सर्टिफ़ाइड रास्ता। टूर्नामेंट-ग्रेड स्क्वाड प्ले के पंद्रह सेशन, एक नेशनल फ्रेमवर्क पर ग्रेडेड, और ऊपर फेडरेशन की पाइपलाइन इंतज़ार करती हुई।",
+  "India has one of the deepest BGMI talent pools on earth. What it's never had is a certified path from ranked lobbies to a real roster. Fifteen sessions of tournament-grade squad play, graded against a structured competency framework, with the federation's pipeline waiting at the top.":
+    "भारत में धरती के सबसे गहरे BGMI टैलेंट पूल्स में से एक है। जो कभी नहीं रहा, वो है रैंक्ड लॉबीज़ से एक असली रोस्टर तक का सर्टिफ़ाइड रास्ता। टूर्नामेंट-ग्रेड स्क्वाड प्ले के पंद्रह सेशन, एक स्ट्रक्चर्ड कॉम्पिटेंसी फ्रेमवर्क पर ग्रेडेड, और ऊपर फेडरेशन की पाइपलाइन इंतज़ार करती हुई।",
   "Enroll for ₹12,000": "₹12,000 में एनरोल करें",
   "Join the free BGMI scrims": "फ्री BGMI स्क्रिम्स जॉइन करें",
   "Why you're stuck": "आप क्यों अटके हैं",
@@ -656,8 +636,6 @@ export const hi: Record<string, string> = {
   "Final Tournament Assessment: graded, on the record": "फ़ाइनल टूर्नामेंट असेसमेंट: ग्रेडेड, रिकॉर्ड पर",
   "A graded tournament-style match with a report that feeds the national federation's pipeline.":
     "एक ग्रेडेड टूर्नामेंट-स्टाइल मैच, जिसकी रिपोर्ट नेशनल फेडरेशन की पाइपलाइन में जाती है।",
-  "Clear the benchmarks and the final Tournament Assessment, and you earn the Gosu Academy × SPEFL-SC BGMI Advanced certificate, issued by India's government skills council and mapped toward the national skills framework. It's proof you trained and were assessed to a real standard, not a participation badge.":
-    "बेंचमार्क और फ़ाइनल टूर्नामेंट असेसमेंट क्लियर करें, और आप Gosu Academy × SPEFL-SC BGMI Advanced सर्टिफिकेट पाते हैं — भारत की सरकारी स्किल्स काउंसिल से जारी और नेशनल स्किल्स फ्रेमवर्क से जुड़ा। यह इस बात का सबूत है कि आपने एक असली स्टैंडर्ड तक ट्रेनिंग ली और असेस हुए — कोई पार्टिसिपेशन बैज नहीं।",
   "You also leave with a documented set of drop plans and rotations, a self-analysis habit built on VOD review, and a graded performance report you can show an org.":
     "साथ ही आप ड्रॉप प्लान और रोटेशन्स का एक डॉक्युमेंटेड सेट, VOD रिव्यू पर बनी सेल्फ़-एनालिसिस की आदत, और एक ग्रेडेड परफ़ॉर्मेंस रिपोर्ट लेकर जाते हैं जिसे किसी ऑर्ग को दिखा सकते हैं।",
   "BGMI Advanced · Certified": "BGMI Advanced · सर्टिफ़ाइड",
@@ -690,26 +668,31 @@ export const hi: Record<string, string> = {
   "Squad rate": "स्क्वाड रेट",
   "Enrol your four": "अपने चारों को एनरोल करें",
   "/ squad": "/ स्क्वाड",
-  "Four players, one price. Save ₹8,000 versus enrolling one by one.": "चार प्लेयर, एक क़ीमत। एक-एक करके एनरोल करने के मुक़ाबले ₹8,000 बचाएँ।",
+  "Four players, one price. Save ₹8,000 versus enrolling one by one (₹10,000/player).":
+    "चार प्लेयर, एक क़ीमत। एक-एक करके एनरोल करने के मुक़ाबले ₹8,000 बचाएँ (₹10,000/प्लेयर)।",
+  "Five players, one team price. Save ₹10,000 versus enrolling one by one (₹10,000/player).":
+    "पाँच प्लेयर, एक टीम क़ीमत। एक-एक करके एनरोल करने के मुक़ाबले ₹10,000 बचाएँ (₹10,000/प्लेयर)।",
+  "₹12,000 · Bank-side EMI available · Hindi & English · Online, live":
+    "₹12,000 · बैंक-साइड EMI उपलब्ध · हिंदी और अंग्रेज़ी · ऑनलाइन, लाइव",
   "Join the free scrims first": "पहले फ्री स्क्रिम्स जॉइन करें",
-  "This is a fixed-schedule programme with a coach, weekly hours, and a nationally accredited certificate at the end, and BGMI skills sit inside a wider esports industry that hires coaches, analysts, and organisers, not only players.":
-    "यह एक तय-शेड्यूल प्रोग्राम है जिसमें एक कोच, वीकली घंटे और आख़िर में एक राष्ट्रीय स्तर पर मान्यता प्राप्त सर्टिफिकेट है, और BGMI स्किल्स एक बड़ी esports इंडस्ट्री का हिस्सा हैं जो सिर्फ़ प्लेयर्स नहीं — कोच, एनालिस्ट और ऑर्गनाइज़र भी हायर करती है।",
+  "This is a fixed-schedule programme with a coach, weekly hours, and an SPEFL-SC industry certificate at the end, and BGMI skills sit inside a wider esports industry that hires coaches, analysts, and organisers, not only players.":
+    "यह एक तय-शेड्यूल प्रोग्राम है जिसमें एक कोच, वीकली घंटे और आख़िर में एक SPEFL-SC इंडस्ट्री सर्टिफिकेट है, और BGMI स्किल्स एक बड़ी esports इंडस्ट्री का हिस्सा हैं जो सिर्फ़ प्लेयर्स नहीं — कोच, एनालिस्ट और ऑर्गनाइज़र भी हायर करती है।",
   "What tier is this for?": "यह किस टियर के लिए है?",
   "We run separate cohorts by skill level, so you train with squads around your tier instead of a mismatch. Tell us where you're at on the free assessment and we'll place you right. Newer to competitive? Start in the free scrims and Foundation resources first.":
     "हम स्किल लेवल के हिसाब से अलग-अलग कोहॉर्ट चलाते हैं, ताकि आप अपने टियर के आस-पास के स्क्वाड के साथ ट्रेन करें, किसी मिसमैच में नहीं। फ्री असेसमेंट पर बताएँ कि आप कहाँ हैं और हम आपको सही जगह रखेंगे। कॉम्पिटिटिव में नए हैं? पहले फ्री स्क्रिम्स और Foundation रिसोर्सेज़ से शुरू करें।",
   "Do I need a full squad to join?": "क्या जॉइन करने के लिए पूरा स्क्वाड चाहिए?",
   "No. You can enrol solo and we place you with a squad, or bring your own four on the squad rate. The Tournament Assessment runs as a tournament-style match against comparable-tier opponents.":
     "नहीं। आप अकेले एनरोल कर सकते हैं और हम आपको एक स्क्वाड के साथ रखते हैं, या स्क्वाड रेट पर अपने चार लाएँ। Tournament Assessment बराबर टियर के विरोधियों के ख़िलाफ़ एक टूर्नामेंट-स्टाइल मैच के तौर पर चलता है।",
-  "The Gosu Academy × SPEFL-SC BGMI Advanced certificate, issued by India's government esports skills council, mapped toward the national skills framework. Full NSQF credit-alignment is in progress.":
-    "Gosu Academy × SPEFL-SC BGMI Advanced सर्टिफिकेट, भारत की सरकारी esports स्किल्स काउंसिल से जारी, नेशनल स्किल्स फ्रेमवर्क से जुड़ा। पूरा NSQF क्रेडिट-अलाइनमेंट जारी है।",
+  "The Gosu Academy × SPEFL-SC BGMI Advanced industry certificate, co-awarded by SPEFL-SC, Gosu Academy, and Bharat Esports Federation against seven written competencies.":
+    "Gosu Academy × SPEFL-SC BGMI Advanced इंडस्ट्री सर्टिफिकेट, सात लिखित कॉम्पिटेंसीज़ पर SPEFL-SC, Gosu Academy और Bharat Esports Federation द्वारा सह-प्रदत्त।",
   "Live. 15 sessions of two hours each, more than half spent in scrims, drills, and review of your own matches.":
     "लाइव। दो-दो घंटे के 15 सेशन, जिनका आधे से ज़्यादा हिस्सा स्क्रिम्स, ड्रिल्स और आपके अपने मैचों के रिव्यू में जाता है।",
   "The road to Conqueror": "Conqueror तक का रास्ता",
   "Stop grinding lobbies alone.": "अकेले लॉबीज़ ग्राइंड करना बंद करें।",
   "Enrol your squad in the next cohort, or test the waters in the free weekly BGMI scrims. Either way, see what coached actually feels like.":
     "अपने स्क्वाड को अगले कोहॉर्ट में एनरोल करें, या फ्री वीकली BGMI स्क्रिम्स में हाथ आज़माएँ। किसी भी तरह, महसूस करें कि कोच होकर खेलना कैसा लगता है।",
-  "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC certified at launch; NSQF credit-alignment in progress. Curriculum from the Gosu Academy BGMI Advanced framework. Hindi & English · India-region servers. Map and key art © KRAFTON / PUBG — placeholder for design.":
-    "Gosu Academy × SPEFL-SC × Bharat Esports. लॉन्च पर SPEFL-SC सर्टिफ़ाइड; NSQF क्रेडिट-अलाइनमेंट जारी है। करिकुलम Gosu Academy BGMI Advanced फ्रेमवर्क से। हिंदी और अंग्रेज़ी · भारत-रीजन सर्वर। मैप और की-आर्ट © KRAFTON / PUBG — डिज़ाइन के लिए प्लेसहोल्डर।",
+  "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC industry certificate. Curriculum from the Gosu Academy BGMI Advanced framework. Hindi & English · India-region servers. Map and key art © KRAFTON / PUBG — placeholder for design.":
+    "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC इंडस्ट्री सर्टिफिकेट। करिकुलम Gosu Academy BGMI Advanced फ्रेमवर्क से। हिंदी और अंग्रेज़ी · भारत-रीजन सर्वर। मैप और की-आर्ट © KRAFTON / PUBG — डिज़ाइन के लिए प्लेसहोल्डर।",
 
   // ═══════════════════════════════════════════════════════════════
   // Coaching page — src/coachingContent.ts
@@ -717,8 +700,8 @@ export const hi: Record<string, string> = {
   "Career track · Esports coaching": "करियर ट्रैक · esports कोचिंग",
   "Start your career as": "अपना करियर शुरू करें",
   "an esports coach.": "एक esports कोच के तौर पर।",
-  "Every server has one player who reads the game better than they play it. That read is a career skill. Fifteen sessions of real coaching craft: practice design, film review, and feedback that actually lands, closed out with a live coaching practicum and a certificate from India's government skills council.":
-    "हर सर्वर में एक प्लेयर ऐसा होता है जो गेम खेलने से बेहतर उसे पढ़ता है। वो समझ एक करियर स्किल है। असली कोचिंग क्राफ्ट के पंद्रह सेशन: प्रैक्टिस डिज़ाइन, फ़िल्म रिव्यू और ऐसा फ़ीडबैक जो सच में असर करे — आख़िर में एक लाइव कोचिंग प्रैक्टिकम और भारत की सरकारी स्किल्स काउंसिल से एक सर्टिफिकेट।",
+  "Every server has one player who reads the game better than they play it. That read is a career skill. Fifteen sessions of real coaching craft: practice design, film review, and feedback that actually lands, closed out with a live coaching practicum and an SPEFL-SC industry certificate.":
+    "हर सर्वर में एक प्लेयर ऐसा होता है जो गेम खेलने से बेहतर उसे पढ़ता है। वो समझ एक करियर स्किल है। असली कोचिंग क्राफ्ट के पंद्रह सेशन: प्रैक्टिस डिज़ाइन, फ़िल्म रिव्यू और ऐसा फ़ीडबैक जो सच में असर करे — आख़िर में एक लाइव कोचिंग प्रैक्टिकम और एक SPEFL-SC इंडस्ट्री सर्टिफिकेट।",
   "Enroll for ₹4,000": "₹4,000 में एनरोल करें",
   "Knowing the game doesn't make you a coach.": "गेम जानने भर से आप कोच नहीं बन जाते।",
   "What's missing isn't game knowledge. It's the craft around it, the part nobody on your friends list can teach you.":
@@ -726,8 +709,8 @@ export const hi: Record<string, string> = {
   "You see it, but you can't prove it": "आप देख लेते हैं, पर साबित नहीं कर पाते",
   "Your reads are right, your calls land, and none of it exists on paper. No portfolio, no credential, no reason for a team to trust you over the next loud voice in Discord.":
     "आपकी रीड्स सही होती हैं, कॉल्स सटीक होती हैं, पर काग़ज़ पर कुछ नहीं। कोई पोर्टफोलियो नहीं, कोई क्रेडेंशियल नहीं, किसी टीम के पास आप पर Discord की अगली ऊँची आवाज़ से ज़्यादा भरोसा करने की कोई वजह नहीं।",
-  "You finish with a six-piece coaching portfolio, a scored live practicum, and a nationally accredited certificate. Evidence, instead of vibes.":
-    "आप एक छह-हिस्सों वाले कोचिंग पोर्टफोलियो, एक स्कोर किए गए लाइव प्रैक्टिकम और एक राष्ट्रीय स्तर पर मान्यता प्राप्त सर्टिफिकेट के साथ ख़त्म करते हैं। वाइब्स नहीं, सबूत।",
+  "You finish with a six-piece coaching portfolio, a scored live practicum, and an SPEFL-SC industry certificate. Evidence, instead of vibes.":
+    "आप एक छह-हिस्सों वाले कोचिंग पोर्टफोलियो, एक स्कोर किए गए लाइव प्रैक्टिकम और एक SPEFL-SC इंडस्ट्री सर्टिफिकेट के साथ ख़त्म करते हैं। वाइब्स नहीं, सबूत।",
   "Your feedback doesn't change anything": "आपके फ़ीडबैक से कुछ नहीं बदलता",
   "You tell a player what went wrong, and next scrim they do it again. In the largest review of the evidence, over a third of feedback made performance worse, because it pointed at the player instead of the decision.":
     "आप एक प्लेयर को बताते हैं कि क्या ग़लत हुआ, और अगले स्क्रिम में वो फिर वही करता है। सबूतों की सबसे बड़ी समीक्षा में, एक-तिहाई से ज़्यादा फ़ीडबैक ने परफ़ॉर्मेंस बिगाड़ी — क्योंकि वो फ़ैसले की बजाय प्लेयर पर उँगली उठा रहा था।",
@@ -811,8 +794,6 @@ export const hi: Record<string, string> = {
   "You coach a live scrim and submit a six-piece coaching portfolio, scored across all seven competencies. That's the certificate, and the job application.":
     "आप एक लाइव स्क्रिम कोच करते हैं और एक छह-हिस्सों वाला कोचिंग पोर्टफोलियो जमा करते हैं, जो सातों कॉम्पिटेंसीज़ पर स्कोर होता है। यही सर्टिफिकेट है, और यही जॉब ऐप्लिकेशन।",
   "A credential, and the receipts to back it.": "एक क्रेडेंशियल, और उसे साबित करने वाली रसीदें।",
-  "Clear the benchmarks and the live practicum, and you earn the Gosu Academy × SPEFL-SC Certified Esports Coach (Foundation), issued with India's government skills council and mapped to the ICCE framework real sport coaching runs on. It's the first credential of its kind in India, and it's graded, not attended.":
-    "बेंचमार्क और लाइव प्रैक्टिकम क्लियर करें, और आप Gosu Academy × SPEFL-SC Certified Esports Coach (Foundation) पाते हैं — भारत की सरकारी स्किल्स काउंसिल के साथ जारी और ICCE फ्रेमवर्क से जुड़ा, जिस पर असली स्पोर्ट कोचिंग चलती है। यह भारत में अपनी तरह का पहला क्रेडेंशियल है, और यह ग्रेडेड है — हाज़िरी वाला नहीं।",
   "You also leave with the portfolio that does the talking: a one-page coaching philosophy, a practice-block plan, a film-review write-up, a player-development plan, a welfare and safeguarding checklist, and your scored practicum report.":
     "साथ ही आप वो पोर्टफोलियो लेकर जाते हैं जो ख़ुद बोलता है: एक-पेज की कोचिंग फ़िलॉसफ़ी, एक प्रैक्टिस-ब्लॉक प्लान, एक फ़िल्म-रिव्यू राइट-अप, एक प्लेयर-डेवलपमेंट प्लान, एक वेलफ़ेयर और सेफ़गार्डिंग चेकलिस्ट, और आपकी स्कोर की गई प्रैक्टिकम रिपोर्ट।",
   "Esports Coach · Foundation": "Esports Coach · Foundation",
@@ -834,9 +815,6 @@ export const hi: Record<string, string> = {
     "गेम की जानकारी को कई टाइटल्स में अपने ख़ुद के टूर्नामेंट ऑर्गनाइज़ करने में बदल दिया।",
   "These alumni didn't all become coaches. They're people who came to us wanting a career in esports and got one, from the broadcast desk to the production booth. Getting you started is the whole point.":
     "ये सभी एलुमनाई कोच नहीं बने। ये वो लोग हैं जो esports में करियर चाहते हुए हमारे पास आए और उन्हें एक करियर मिला — ब्रॉडकास्ट डेस्क से लेकर प्रोडक्शन बूथ तक। आपको शुरू करवाना ही पूरी बात है।",
-  "₹4,000. The cheapest seat in the industry.": "₹4,000। इंडस्ट्री की सबसे सस्ती सीट।",
-  "One payment, everything included. Less than a season of skins, for a government-certified credential and a portfolio you can put in front of an academy. Under 0.5% of Gosu students ever ask for a refund, and the assessment call is free, so you can find out if coaching is your lane before you spend a rupee.":
-    "एक पेमेंट, सब कुछ शामिल। एक सीज़न की स्किन्स से भी कम में — एक सरकार-सर्टिफ़ाइड क्रेडेंशियल और एक पोर्टफोलियो जिसे आप किसी अकादमी के सामने रख सकें। Gosu के 0.5% से भी कम स्टूडेंट्स कभी रिफंड माँगते हैं, और असेसमेंट कॉल फ्री है, ताकि एक रुपया ख़र्च करने से पहले आप जान लें कि कोचिंग आपकी लेन है या नहीं।",
   "/ course": "/ कोर्स",
   "Coaching reps, film review & scenario work": "कोचिंग रेप्स, फ़िल्म रिव्यू और सिनारियो वर्क",
   "Participant workbook & film-review logs": "पार्टिसिपेंट वर्कबुक और फ़िल्म-रिव्यू लॉग्स",
@@ -850,9 +828,6 @@ export const hi: Record<string, string> = {
   "Assistant coach": "असिस्टेंट कोच",
   "Head coach · performance lead": "हेड कोच · परफ़ॉर्मेंस लीड",
   "It's a teaching job. With a certificate.": "यह एक टीचिंग जॉब है। सर्टिफिकेट के साथ।",
-  "Coaching is the esports career families already understand: fixed hours, a written framework, and a credential issued with a government skills council. The industry hires coaches, analysts, and mentors. That's steady work that doesn't depend on winning the pro lottery.":
-    "कोचिंग वो esports करियर है जिसे परिवार पहले से समझते हैं: तय घंटे, एक लिखित फ्रेमवर्क, और एक सरकारी स्किल्स काउंसिल के साथ जारी एक क्रेडेंशियल। इंडस्ट्री कोच, एनालिस्ट और मेंटर हायर करती है। यह ऐसा टिकाऊ काम है जो प्रो-लॉटरी जीतने पर निर्भर नहीं करता।",
-  "Certified with SPEFL-SC, India's government skills council": "SPEFL-SC — भारत की सरकारी स्किल्स काउंसिल — के साथ सर्टिफ़ाइड",
   "Assessed against a written framework mapped to real sport coaching (ICCE)":
     "एक लिखित फ्रेमवर्क पर परखा गया, जो असली स्पोर्ट कोचिंग (ICCE) से जुड़ा है",
   "Player welfare and safeguarding are graded competencies, not footnotes":
@@ -864,8 +839,8 @@ export const hi: Record<string, string> = {
   "Which game will I coach?": "मैं कौन-सा गेम कोच करूँगा?",
   "The coaching craft is title-agnostic: the loop, feedback, and welfare work the same everywhere. Applied sessions run in Valorant and BGMI, and you pick one of the two as your title for the live practicum.":
     "कोचिंग क्राफ्ट टाइटल से बंधा नहीं है: लूप, फ़ीडबैक और वेलफ़ेयर हर जगह एक जैसे काम करते हैं। अप्लाइड सेशन Valorant और BGMI में चलते हैं, और लाइव प्रैक्टिकम के लिए आप इन दोनों में से एक टाइटल चुनते हैं।",
-  "The Gosu Academy × SPEFL-SC Certified Esports Coach (Foundation), issued with India's government esports skills council and mapped to the ICCE International Sport Coaching Framework. Full NSQF credit-alignment is in progress.":
-    "Gosu Academy × SPEFL-SC Certified Esports Coach (Foundation), भारत की सरकारी esports स्किल्स काउंसिल के साथ जारी और ICCE International Sport Coaching Framework से जुड़ा। पूरा NSQF क्रेडिट-अलाइनमेंट जारी है।",
+  "The Gosu Academy × SPEFL-SC Certified Esports Coach (Foundation) industry certificate, co-awarded by SPEFL-SC, Gosu Academy, and Bharat Esports Federation and mapped to the ICCE International Sport Coaching Framework.":
+    "Gosu Academy × SPEFL-SC Certified Esports Coach (Foundation) इंडस्ट्री सर्टिफिकेट, SPEFL-SC, Gosu Academy और Bharat Esports Federation द्वारा सह-प्रदत्त और ICCE International Sport Coaching Framework से जुड़ा।",
   "Will this get me a job?": "क्या इससे मुझे जॉब मिलेगी?",
   "Here's the honest version: nobody in esports hires on a certificate alone; they hire on proof. Salaried seats at pro orgs are scarce and we won't pretend otherwise. The real, growing demand is grassroots, academy, scholastic, and freelance coaching, and this course is built to make you employable exactly there: a credential plus a portfolio plus a scored practicum.":
     "ईमानदार जवाब यह है: esports में कोई सिर्फ़ सर्टिफिकेट पर हायर नहीं करता; लोग सबूत पर हायर करते हैं। प्रो ऑर्ग्स में सैलरी वाली सीटें कम हैं और हम इसे छिपाएँगे नहीं। असली, बढ़ती हुई माँग ग्रासरूट, अकादमी, स्कोलैस्टिक और फ्रीलांस कोचिंग में है, और यह कोर्स आपको ठीक वहीं के लिए एम्प्लॉयेबल बनाने के लिए बना है: एक क्रेडेंशियल + एक पोर्टफोलियो + एक स्कोर किया गया प्रैक्टिकम।",
@@ -877,8 +852,8 @@ export const hi: Record<string, string> = {
   "Enrol in the next cohort, or book the free assessment call and find out if coaching is your lane. Either way, your game sense deserves more than spectator mode.":
     "अगले कोहॉर्ट में एनरोल करें, या फ्री असेसमेंट कॉल बुक करें और जानें कि कोचिंग आपकी लेन है या नहीं। किसी भी तरह, आपका गेम सेंस स्पेक्टेटर मोड से ज़्यादा का हक़दार है।",
   "₹4,000 one-time · Hindi & English · Online, live": "₹4,000 एक बार · हिंदी और अंग्रेज़ी · ऑनलाइन, लाइव",
-  "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC certified at launch; NSQF credit-alignment in progress. Curriculum from the Gosu Academy Certified Esports Coach (Foundation) framework, mapped to the ICCE International Sport Coaching Framework. Hindi & English · Online, live. Imagery is AI-generated concept art — placeholder for launch photography.":
-    "Gosu Academy × SPEFL-SC × Bharat Esports. लॉन्च पर SPEFL-SC सर्टिफ़ाइड; NSQF क्रेडिट-अलाइनमेंट जारी है। करिकुलम Gosu Academy Certified Esports Coach (Foundation) फ्रेमवर्क से, ICCE International Sport Coaching Framework से जुड़ा। हिंदी और अंग्रेज़ी · ऑनलाइन, लाइव। इमेजरी AI-जनरेटेड कॉन्सेप्ट आर्ट है — लॉन्च फ़ोटोग्राफ़ी के लिए प्लेसहोल्डर।",
+  "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC industry certificate. Curriculum from the Gosu Academy Certified Esports Coach (Foundation) framework, mapped to the ICCE International Sport Coaching Framework. Hindi & English · Online, live. Imagery is AI-generated concept art — placeholder for launch photography.":
+    "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC इंडस्ट्री सर्टिफिकेट। करिकुलम Gosu Academy Certified Esports Coach (Foundation) फ्रेमवर्क से, ICCE International Sport Coaching Framework से जुड़ा। हिंदी और अंग्रेज़ी · ऑनलाइन, लाइव। इमेजरी AI-जनरेटेड कॉन्सेप्ट आर्ट है — लॉन्च फ़ोटोग्राफ़ी के लिए प्लेसहोल्डर।",
 
   // Legal — the "Last updated" date, shared across all four legal docs.
   "3 July 2026": "3 जुलाई 2026",
@@ -888,8 +863,6 @@ export const hi: Record<string, string> = {
   // ═══════════════════════════════════════════════════════════════
   "Career track · Tournament operations": "करियर ट्रैक · टूर्नामेंट ऑपरेशंस",
   "a tournament organizer.": "एक टूर्नामेंट ऑर्गनाइज़र के तौर पर।",
-  "India hosted 275+ large esports tournaments last year, and behind every one of them is someone holding the bracket, the rulebook, and the payout together. Fifteen sessions of real event craft, a capstone tournament you actually run, and a certificate from India's government skills council.":
-    "भारत ने पिछले साल 275+ बड़े esports टूर्नामेंट होस्ट किए, और उनमें से हर एक के पीछे कोई है जो ब्रैकेट, रूलबुक और पेआउट — सब एक साथ संभालता है। असली इवेंट क्राफ्ट के पंद्रह सेशन, एक कैपस्टोन टूर्नामेंट जिसे आप सच में चलाते हैं, और भारत की सरकारी स्किल्स काउंसिल से एक सर्टिफिकेट।",
   "Enroll for ₹5,000": "₹5,000 में एनरोल करें",
   "Why events fall apart": "इवेंट क्यों बिखर जाते हैं",
   "Anyone can make a bracket. Almost nobody can run one.": "ब्रैकेट कोई भी बना सकता है। चलाना क़रीब-क़रीब कोई नहीं जानता।",
@@ -994,8 +967,6 @@ export const hi: Record<string, string> = {
   "You run a real tournament and submit an eight-piece event portfolio, scored across all seven competencies. That's the certificate, and the first line of your CV.":
     "आप एक असली टूर्नामेंट चलाते हैं और एक आठ-हिस्सों वाला इवेंट पोर्टफोलियो जमा करते हैं, जो सातों कॉम्पिटेंसीज़ पर स्कोर होता है। यही सर्टिफिकेट है, और आपके CV की पहली लाइन।",
   "A credential, and an event on your record.": "एक क्रेडेंशियल, और आपके रिकॉर्ड पर एक इवेंट।",
-  "Clear the benchmarks and the capstone, and you earn the Gosu Academy × SPEFL-SC Certified Esports Tournament Organizer (Foundation), issued with India's government skills council for a job no Indian qualification covers yet. Graded on running a real event, not on a written test.":
-    "बेंचमार्क और कैपस्टोन क्लियर करें, और आप Gosu Academy × SPEFL-SC Certified Esports Tournament Organizer (Foundation) पाते हैं — भारत की सरकारी स्किल्स काउंसिल के साथ जारी, एक ऐसी जॉब के लिए जिसे अभी कोई भारतीय क्वालिफ़िकेशन कवर नहीं करता। किसी लिखित टेस्ट पर नहीं, एक असली इवेंट चलाने पर ग्रेड किया गया।",
   "You also leave with the portfolio the market actually hires on: an event plan and budget, a format decision with its math, a full rulebook, a run of show, a sponsorship deck, payout and safeguarding checklists, and your capstone event report.":
     "साथ ही आप वो पोर्टफोलियो लेकर जाते हैं जिस पर मार्केट सच में हायर करता है: एक इवेंट प्लान और बजट, अपने मैथ के साथ एक फ़ॉर्मेट फ़ैसला, एक पूरा रूलबुक, एक रन ऑफ़ शो, एक स्पॉन्सरशिप डेक, पेआउट और सेफ़गार्डिंग चेकलिस्ट, और आपकी कैपस्टोन इवेंट रिपोर्ट।",
   "Tournament Organizer · Foundation": "Tournament Organizer · Foundation",
@@ -1037,8 +1008,8 @@ export const hi: Record<string, string> = {
   "Operations manager": "ऑपरेशंस मैनेजर",
   "Head of operations · esports director": "हेड ऑफ़ ऑपरेशंस · esports डायरेक्टर",
   "Event management, for a recognised sport.": "इवेंट मैनेजमेंट, एक मान्यता-प्राप्त खेल के लिए।",
-  "Esports is officially a recognised sport in India, and the 2025 online-gaming law explicitly protects tournaments: entry fees and performance prizes are legal, betting is not. This course trains the version of that job families can already name, with operations, budgets, rules, and broadcast, and a nationally accredited certificate at the end.":
-    "भारत में esports आधिकारिक तौर पर एक मान्यता-प्राप्त खेल है, और 2025 के ऑनलाइन-गेमिंग क़ानून ने साफ़-साफ़ टूर्नामेंट्स को सुरक्षा दी है: एंट्री फ़ीस और परफ़ॉर्मेंस प्राइज़ क़ानूनी हैं, बेटिंग नहीं। यह कोर्स उस जॉब का वो रूप सिखाता है जिसे परिवार पहले से जानते हैं — ऑपरेशंस, बजट, रूल्स और ब्रॉडकास्ट के साथ, और आख़िर में एक राष्ट्रीय स्तर पर मान्यता प्राप्त सर्टिफिकेट।",
+  "Esports is officially a recognised sport in India, and the 2025 online-gaming law explicitly protects tournaments: entry fees and performance prizes are legal, betting is not. This course trains the version of that job families can already name, with operations, budgets, rules, and broadcast, and an SPEFL-SC industry certificate at the end.":
+    "भारत में esports आधिकारिक तौर पर एक मान्यता-प्राप्त खेल है, और 2025 के ऑनलाइन-गेमिंग क़ानून ने साफ़-साफ़ टूर्नामेंट्स को सुरक्षा दी है: एंट्री फ़ीस और परफ़ॉर्मेंस प्राइज़ क़ानूनी हैं, बेटिंग नहीं। यह कोर्स उस जॉब का वो रूप सिखाता है जिसे परिवार पहले से जानते हैं — ऑपरेशंस, बजट, रूल्स और ब्रॉडकास्ट के साथ, और आख़िर में एक SPEFL-SC इंडस्ट्री सर्टिफिकेट।",
   "Compliance, tax basics, and safeguarding are graded competencies":
     "कॉम्प्लायंस, टैक्स की बुनियाद और सेफ़गार्डिंग ग्रेडेड कॉम्पिटेंसीज़ हैं",
   "A real, documented event on the student's record by graduation":
@@ -1053,8 +1024,8 @@ export const hi: Record<string, string> = {
   "Is running paid tournaments even legal in India?": "क्या भारत में पेड टूर्नामेंट चलाना क़ानूनी भी है?",
   "Yes, and the ground just shifted in the organizer's favour. Esports is a recognised sport, and the 2025 online-gaming law that banned real-money games explicitly carved esports out: participation fees and performance-based prizes are allowed, betting on outcomes is not. The course teaches that bright line, the GST and TDS basics, and when to hand it to a professional.":
     "हाँ, और ज़मीन अभी-अभी ऑर्गनाइज़र के हक़ में खिसकी है। esports एक मान्यता-प्राप्त खेल है, और 2025 के जिस ऑनलाइन-गेमिंग क़ानून ने रियल-मनी गेम्स पर रोक लगाई, उसने साफ़-साफ़ esports को अलग रखा: पार्टिसिपेशन फ़ीस और परफ़ॉर्मेंस-बेस्ड प्राइज़ की इजाज़त है, नतीजों पर बेटिंग की नहीं। कोर्स वही साफ़ लकीर सिखाता है, GST और TDS की बुनियाद, और यह कि कब इसे किसी प्रोफेशनल के हवाले करना है।",
-  "The Gosu Academy × SPEFL-SC Certified Esports Tournament Organizer (Foundation), issued with India's government esports skills council. No national qualification for esports organizers exists anywhere yet; this program is built to align with India's first when it lands. NSQF credit-alignment is in progress.":
-    "Gosu Academy × SPEFL-SC Certified Esports Tournament Organizer (Foundation), भारत की सरकारी esports स्किल्स काउंसिल के साथ जारी। esports ऑर्गनाइज़र्स के लिए अभी कहीं कोई नेशनल क्वालिफ़िकेशन नहीं है; यह प्रोग्राम भारत के पहले क्वालिफ़िकेशन के आने पर उससे अलाइन होने के लिए बना है। NSQF क्रेडिट-अलाइनमेंट जारी है।",
+  "The Gosu Academy × SPEFL-SC Certified Esports Tournament Organizer (Foundation) industry certificate, co-awarded by SPEFL-SC, Gosu Academy, and Bharat Esports Federation against seven written competencies.":
+    "Gosu Academy × SPEFL-SC Certified Esports Tournament Organizer (Foundation) इंडस्ट्री सर्टिफिकेट, सात लिखित कॉम्पिटेंसीज़ पर SPEFL-SC, Gosu Academy और Bharat Esports Federation द्वारा सह-प्रदत्त।",
   "The honest version: this market hires on portfolios, not certificates, and salaried seats are competitive. That's exactly why the course is built around artifacts. You graduate with eight portfolio pieces and a real event on your record, which is what freelance work, admin gigs, and agency ops roles actually screen for.":
     "ईमानदार जवाब: यह मार्केट सर्टिफिकेट पर नहीं, पोर्टफोलियो पर हायर करता है, और सैलरी वाली सीटें कॉम्पिटिटिव हैं। इसीलिए तो कोर्स आर्टिफैक्ट्स के इर्द-गिर्द बना है। आप आठ पोर्टफोलियो पीस और अपने रिकॉर्ड पर एक असली इवेंट के साथ ग्रेजुएट करते हैं — यही तो फ्रीलांस काम, एडमिन गिग्स और एजेंसी ऑप्स रोल्स असल में देखते हैं।",
   "Your name on the run of show": "रन ऑफ़ शो पर आपका नाम",
@@ -1062,8 +1033,8 @@ export const hi: Record<string, string> = {
   "Enrol in the next cohort, or book the free assessment call and see if ops is your lane. India's tournament scene is growing either way. The only question is who's running it.":
     "अगले कोहॉर्ट में एनरोल करें, या फ्री असेसमेंट कॉल बुक करें और देखें कि ऑप्स आपकी लेन है या नहीं। भारत का टूर्नामेंट सीन वैसे भी बढ़ रहा है। सवाल बस इतना है कि इसे चला कौन रहा है।",
   "₹5,000 one-time · Hindi & English · Online, live": "₹5,000 एक बार · हिंदी और अंग्रेज़ी · ऑनलाइन, लाइव",
-  "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC certified at launch; NSQF credit-alignment in progress. Curriculum from the Gosu Academy Certified Esports Tournament Organizer (Foundation) framework. Nothing on this page is legal or tax advice. Hindi & English · Online, live. Imagery is AI-generated concept art — placeholder for launch photography.":
-    "Gosu Academy × SPEFL-SC × Bharat Esports. लॉन्च पर SPEFL-SC सर्टिफ़ाइड; NSQF क्रेडिट-अलाइनमेंट जारी है। करिकुलम Gosu Academy Certified Esports Tournament Organizer (Foundation) फ्रेमवर्क से। इस पेज पर कुछ भी क़ानूनी या टैक्स सलाह नहीं है। हिंदी और अंग्रेज़ी · ऑनलाइन, लाइव। इमेजरी AI-जनरेटेड कॉन्सेप्ट आर्ट है — लॉन्च फ़ोटोग्राफ़ी के लिए प्लेसहोल्डर।",
+  "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC industry certificate. Curriculum from the Gosu Academy Certified Esports Tournament Organizer (Foundation) framework. Nothing on this page is legal or tax advice. Hindi & English · Online, live. Imagery is AI-generated concept art — placeholder for launch photography.":
+    "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC इंडस्ट्री सर्टिफिकेट। करिकुलम Gosu Academy Certified Esports Tournament Organizer (Foundation) फ्रेमवर्क से। इस पेज पर कुछ भी क़ानूनी या टैक्स सलाह नहीं है। हिंदी और अंग्रेज़ी · ऑनलाइन, लाइव। इमेजरी AI-जनरेटेड कॉन्सेप्ट आर्ट है — लॉन्च फ़ोटोग्राफ़ी के लिए प्लेसहोल्डर।",
 
   // ═══════════════════════════════════════════════════════════════
   // Legal pages — src/legalContent.ts

@@ -6,8 +6,7 @@ import Lenis from "lenis";
 import Logo from "../../components/Logo";
 import GosuSpeflLockup from "../../components/GosuSpeflLockup";
 import SocialLinks from "../../components/SocialLinks";
-import { useRegisterModal } from "../../context/RegisterModalContext";
-import { DISCORD_URL } from "../../lib/links";
+import { DISCORD_URL, WAITLIST_FORM_URL } from "../../lib/links";
 import Reticle from "../../components/fx/Reticle";
 import ClickSpark from "../../components/fx/ClickSpark";
 import Magnet from "../../components/fx/Magnet";
@@ -32,7 +31,6 @@ export default function Coaching() {
 }
 
 function CoachingInner() {
-  const { openRegisterModal } = useRegisterModal();
   const { t: tr } = useI18n();
   const {
     cHero,
@@ -197,13 +195,14 @@ function CoachingInner() {
           <SocialLinks variant="nav" />
           <LangToggle />
           <Magnet padding={44} strength={4}>
-            <button
-              type="button"
+            <a
               className="vbtn vbtn--red vbtn--sm"
-              onClick={() => openRegisterModal("coaching")}
+              href={WAITLIST_FORM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
             >
               Join The Waitlist
-            </button>
+            </a>
           </Magnet>
         </div>
       </header>
@@ -233,13 +232,14 @@ function CoachingInner() {
           <p className="va-hero__sub">{cHero.sub}</p>
           <div className="va-hero__cta">
             <Magnet padding={70} strength={3}>
-              <button
-                type="button"
+              <a
                 className="vbtn vbtn--red vbtn--lg"
-                onClick={() => openRegisterModal("coaching")}
+                href={WAITLIST_FORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 {cHero.ctaPrimary}
-              </button>
+              </a>
             </Magnet>
             <Magnet padding={60} strength={4}>
               <Link className="vbtn vbtn--ghost vbtn--lg" to="/#titles">
@@ -249,7 +249,7 @@ function CoachingInner() {
           </div>
           <div className="va-hero__lockup">
             <span className="vlockup">
-              {tr("Certified by")} <b>SPEFL-SC (Nationally Accredited)</b> <i>×</i> <b>Bharat Esports Federation</b> <i>×</i>{" "}
+              {tr("Certified by")} <b>SPEFL-SC (Sector Skill Council)</b> <i>×</i> <b>Bharat Esports Federation</b> <i>×</i>{" "}
               <b>Gosu Academy</b>
             </span>
           </div>
@@ -503,13 +503,14 @@ function CoachingInner() {
             <p className="va-lead">{cPrice.body}</p>
             <div className="va-price__cta">
               <Magnet padding={70} strength={3}>
-                <button
-                  type="button"
+                <a
                   className="vbtn vbtn--red vbtn--lg"
-                  onClick={() => openRegisterModal("coaching")}
+                  href={WAITLIST_FORM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
                   {cPrice.ctaPrimary}
-                </button>
+                </a>
               </Magnet>
               <Magnet padding={60} strength={4}>
                 <a className="vbtn vbtn--ghost vbtn--lg" href={DISCORD_URL} target="_blank" rel="noopener noreferrer">
@@ -523,11 +524,7 @@ function CoachingInner() {
               <span className="va-price__cardglow" aria-hidden />
               <h4>{cPrice.card.title}</h4>
               <div className="va-price__amt">
-                <div className="va-price__badge-row">
-                  <span className="va-price__badge">{cPrice.card.discount}</span>
-                </div>
                 <div className="va-price__compare">
-                  <del className="va-price__mrp">{cPrice.card.mrp}</del>
                   <div className="va-price__current">
                     {cPrice.card.amount}
                     <small>{cPrice.card.unit}</small>
@@ -649,13 +646,14 @@ function CoachingInner() {
           <p className="va-lead">{cFinal.body}</p>
           <div className="va-final__cta">
             <Magnet padding={80} strength={2.6}>
-              <button
-                type="button"
+              <a
                 className="vbtn vbtn--red vbtn--lg"
-                onClick={() => openRegisterModal("coaching")}
+                href={WAITLIST_FORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 {cFinal.ctaPrimary}
-              </button>
+              </a>
             </Magnet>
             <Magnet padding={70} strength={3.4}>
               <Link className="vbtn vbtn--ghost vbtn--lg" to="/#titles">

@@ -6,8 +6,7 @@ import Lenis from "lenis";
 import Logo from "../../components/Logo";
 import GosuSpeflLockup from "../../components/GosuSpeflLockup";
 import SocialLinks from "../../components/SocialLinks";
-import { useRegisterModal } from "../../context/RegisterModalContext";
-import { DISCORD_URL } from "../../lib/links";
+import { DISCORD_URL, WAITLIST_FORM_URL } from "../../lib/links";
 import Reticle from "../../components/fx/Reticle";
 import ClickSpark from "../../components/fx/ClickSpark";
 import Magnet from "../../components/fx/Magnet";
@@ -32,7 +31,6 @@ export default function TournamentOps() {
 }
 
 function TournamentOpsInner() {
-  const { openRegisterModal } = useRegisterModal();
   const root = useRef<HTMLDivElement>(null);
   // click-to-reveal state (same interaction set as the BGMI page)
   const [painOpen, setPainOpen] = useState(0); // expanded "why events fall apart" card (-1 = none)
@@ -185,13 +183,14 @@ function TournamentOpsInner() {
           <SocialLinks variant="nav" />
           <LangToggle />
           <Magnet padding={44} strength={4}>
-            <button
-              type="button"
+            <a
               className="vbtn vbtn--red vbtn--sm"
-              onClick={() => openRegisterModal("tournament-ops")}
+              href={WAITLIST_FORM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
             >
               Join The Waitlist
-            </button>
+            </a>
           </Magnet>
         </div>
       </header>
@@ -221,13 +220,14 @@ function TournamentOpsInner() {
           <p className="va-hero__sub">{tHero.sub}</p>
           <div className="va-hero__cta">
             <Magnet padding={70} strength={3}>
-              <button
-                type="button"
+              <a
                 className="vbtn vbtn--red vbtn--lg"
-                onClick={() => openRegisterModal("tournament-ops")}
+                href={WAITLIST_FORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 {tHero.ctaPrimary}
-              </button>
+              </a>
             </Magnet>
             <Magnet padding={60} strength={4}>
               <Link className="vbtn vbtn--ghost vbtn--lg" to="/#titles">
@@ -237,7 +237,7 @@ function TournamentOpsInner() {
           </div>
           <div className="va-hero__lockup">
             <span className="vlockup">
-              {tr("Certified by")} <b>SPEFL-SC (Nationally Accredited)</b> <i>×</i> <b>Bharat Esports Federation</b> <i>×</i>{" "}
+              {tr("Certified by")} <b>SPEFL-SC (Sector Skill Council)</b> <i>×</i> <b>Bharat Esports Federation</b> <i>×</i>{" "}
               <b>Gosu Academy</b>
             </span>
           </div>
@@ -491,13 +491,14 @@ function TournamentOpsInner() {
             <p className="va-lead">{tPrice.body}</p>
             <div className="va-price__cta">
               <Magnet padding={70} strength={3}>
-                <button
-                  type="button"
+                <a
                   className="vbtn vbtn--red vbtn--lg"
-                  onClick={() => openRegisterModal("tournament-ops")}
+                  href={WAITLIST_FORM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
                   {tPrice.ctaPrimary}
-                </button>
+                </a>
               </Magnet>
               <Magnet padding={60} strength={4}>
                 <a className="vbtn vbtn--ghost vbtn--lg" href={DISCORD_URL} target="_blank" rel="noopener noreferrer">
@@ -511,11 +512,7 @@ function TournamentOpsInner() {
               <span className="va-price__cardglow" aria-hidden />
               <h4>{tPrice.card.title}</h4>
               <div className="va-price__amt">
-                <div className="va-price__badge-row">
-                  <span className="va-price__badge">{tPrice.card.discount}</span>
-                </div>
                 <div className="va-price__compare">
-                  <del className="va-price__mrp">{tPrice.card.mrp}</del>
                   <div className="va-price__current">
                     {tPrice.card.amount}
                     <small>{tPrice.card.unit}</small>
@@ -637,13 +634,14 @@ function TournamentOpsInner() {
           <p className="va-lead">{tFinal.body}</p>
           <div className="va-final__cta">
             <Magnet padding={80} strength={2.6}>
-              <button
-                type="button"
+              <a
                 className="vbtn vbtn--red vbtn--lg"
-                onClick={() => openRegisterModal("tournament-ops")}
+                href={WAITLIST_FORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 {tFinal.ctaPrimary}
-              </button>
+              </a>
             </Magnet>
             <Magnet padding={70} strength={3.4}>
               <Link className="vbtn vbtn--ghost vbtn--lg" to="/#titles">

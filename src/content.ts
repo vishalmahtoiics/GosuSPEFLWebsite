@@ -9,19 +9,19 @@ export const brand = {
 };
 
 export const hero = {
-  authorityRibbon: "Nationally Accredited Esports Education · SPEFL-SC · Bharat Esports Federation",
-  eyebrow: "India's first government-certified esports academy",
+  authorityRibbon: "SPEFL-SC Industry Certification · Gosu Academy · Bharat Esports Federation",
+  eyebrow: "India's SPEFL-SC industry-certified esports academy",
   // Headline rendered word-by-word; the last word gets the gold accent.
   headline: ["Make", "esports", "your", "career"],
   headlinePlain: "Make esports your career.",
-  sub: "World-class esports training, now certified by SPEFL-SC, India's government skills council. We turn esports passion and skill into recognised, paid professionals, and put India on the map of world esports.",
+  sub: "World-class esports training, with an official SPEFL-SC industry certificate co-awarded with Gosu Academy and Bharat Esports Federation. We turn esports passion and skill into structured, career-ready professionals, and put India on the map of world esports.",
   ctaPrimary: "Explore Our Courses",
   ctaSecondary: "Join The Waitlist",
   badges: [
-    { title: "Nationally Accredited", subtitle: "SPEFL-SC Awarding Body" },
+    { title: "Industry Certified", subtitle: "SPEFL-SC Awarding Body" },
     { title: "Bharat Esports Federation", subtitle: "24 State Chapters" },
     { title: "Asian Games & Olympics", subtitle: "National Talent Pipeline" },
-    { title: "NEP 2020 Higher Ed", subtitle: "DigiLocker ABC Credits" },
+    { title: "75% Practical Pedagogy", subtitle: "Live Scrims & VOD Review" },
   ],
 };
 
@@ -34,16 +34,16 @@ export const stats = [
 ];
 
 export const partnership = {
-  kicker: "National Sovereign Alliance",
-  title: "Government Accreditation Meets World-Class Coaching.",
-  body: "Turning grassroots passion into professional careers. A direct alliance uniting international champion coaches, national government skilling standards, and India's official democratic governing federation.",
+  kicker: "Strategic Tripartite Alliance",
+  title: "Industry Standards Meet World-Class Coaching.",
+  body: "Turning grassroots passion into professional careers. A direct alliance uniting international champion coaches, SPEFL-SC sector skilling standards, and India's national esports federation.",
   pillars: [
     {
       tag: "01 · SKILLING & ACCREDITATION",
       title: "SPEFL-SC",
       logo: "/logos/SPEFL_White.png",
       mark: "",
-      body: "Government Accreditation Body. Founded under NSDC, SPEFL-SC deploys National Occupational Standards (NOS) and official NSQF qualifications for esports education across India.",
+      body: "Sector Skill Council. SPEFL-SC (MSDE & NSDC) establishes occupational standards, curriculum benchmarks, and awards official industry certificates for esports education across India.",
     },
     {
       tag: "02 · NATIONAL GOVERNANCE",
@@ -63,13 +63,13 @@ export const partnership = {
   foundationPillars: [
     {
       num: "01",
-      title: "Sovereign Governance",
+      title: "Federation Governance",
       desc: "Anchored by SPEFL-SC; democratic federation of 24 registered state associations; official gateway to Asian Games 2026 & IOC Olympic Esports Games.",
     },
     {
       num: "02",
       title: "Vocational Skilling",
-      desc: "Tripartite Gosu × SPEFL-SC venture; NSQF qualification packs professionalizing Coaches, Referees, Analysts, and Broadcast Engineers with accredited diplomas.",
+      desc: "Tripartite Gosu × SPEFL-SC venture; structured 30-hour industry certification tracks professionalizing Athletes, Coaches, and Tournament Organisers.",
     },
     {
       num: "03",
@@ -79,7 +79,7 @@ export const partnership = {
     {
       num: "04",
       title: "Collegiate & School Outreach",
-      desc: "Leveraging SPEFL-SC's nationwide ecosystem of affiliated academic institutions, schools, and 85+ training partners; NEP 2020 vocational credit integration and grassroots scouting combines.",
+      desc: "Leveraging SPEFL-SC's nationwide ecosystem of affiliated academic institutions, schools, and 85+ training partners through workshops, masterclasses, and grassroots scouting combines.",
     },
   ],
 };
@@ -143,9 +143,8 @@ export const programs = [
   {
     code: "TRACK 01",
     name: "Valorant",
-    mrp: "₹15,000",
-    price: "₹10,000",
-    squadRate: "Squad (5 players): ₹45,000",
+    price: "₹12,000",
+    squadRate: "Squad (5 players): ₹50,000",
     forWho: "A certified competitive season, the road to Radiant.",
     points: [
       "15 live sessions · 30 hours",
@@ -158,9 +157,8 @@ export const programs = [
   {
     code: "TRACK 02",
     name: "BGMI",
-    mrp: "₹15,000",
-    price: "₹10,000",
-    squadRate: "Squad (4 players): ₹36,000",
+    price: "₹12,000",
+    squadRate: "Squad (4 players): ₹40,000",
     forWho: "India's most-played title, coached to a national standard.",
     points: [
       "15 sessions · 30 hours",
@@ -173,22 +171,20 @@ export const programs = [
   {
     code: "TRACK 03",
     name: "Coaching",
-    mrp: "₹15,000",
-    price: "₹10,000",
+    price: "₹12,000",
     forWho: "Turn game sense into a certified coaching career.",
     points: [
       "15 live sessions · 30 hours",
       "Live coaching practicum, scored",
       "SPEFL-SC certificate",
-      "Portfolio & NSQF alignment",
+      "6-piece coaching portfolio",
     ],
     href: "/coaching",
   },
   {
     code: "TRACK 04",
     name: "Tournament Ops",
-    mrp: "₹15,000",
-    price: "₹10,000",
+    price: "₹12,000",
     forWho: "Run the events that fill arenas.",
     points: [
       "Run a real event during the course",
@@ -223,7 +219,7 @@ export const method = {
     {
       n: "04",
       title: "Certify",
-      body: "Clear the national assessment to earn your official government-recognized certificate.",
+      body: "Clear the graded assessment to earn your official SPEFL-SC industry certificate.",
     },
   ],
   proof:
@@ -321,7 +317,7 @@ export const certification = {
   kicker: "Official Certification",
   title: "A Real Credential, Not Just Screen Time",
   body: "Complete your training and earn an official co-branded Gosu Academy × SPEFL-SC certificate mapped to India's national skills framework. Concrete proof of skill for pro rosters, universities, and esports employers.",
-  badges: ["SPEFL-SC Certified", "NSQF Framework", "Bharat Esports Backed"],
+  badges: ["SPEFL-SC Industry Certified", "75% Practical Training", "Bharat Esports Backed"],
   // Specimen document rendered by <Certificate/>. The homepage shows the
   // flagship Valorant credential; course pages carry their own variant.
   doc: {
@@ -337,7 +333,7 @@ export const finalCta = {
   title: "Start Your Esports Career Today.",
   body: "Inaugural batches are filling fast. Join the waitlist for free to secure your trial spot and get full curriculum access.",
   cta: "Join The Waitlist",
-  note: "Bank EMI available · Government accredited · Hindi & English batches",
+  note: "Bank EMI available · SPEFL-SC industry certificate · Hindi & English batches",
 };
 
 // Additional homepage sections.
@@ -366,7 +362,7 @@ export const twoDoors = {
     {
       tag: "Build",
       title: "Work in the Industry",
-      body: "Accredited diplomas and practical credentials for the high-demand professional careers running live esports leagues and organizations.",
+      body: "Practical industry credentials for the high-demand professional careers running live esports leagues and organizations.",
       badge: "02 // INDUSTRY PATH",
       groupLabel: "ESPORTS INDUSTRY CAREER ROLES",
       items: [
@@ -377,7 +373,7 @@ export const twoDoors = {
         { name: "Match Referee", tag: "Rules & Staging" },
         { name: "VOD / Data Analyst", tag: "Performance Analytics" },
       ],
-      note: "SPEFL-SC accredited credentials recognized by tournament organizers, colleges, and national federations.",
+      note: "SPEFL-SC industry certificates designed for tournament organizers, colleges, and esports employers.",
     },
   ],
 };
@@ -491,7 +487,7 @@ export const parentBridge = {
   title: "Is Esports a Real Career in India?",
   body: "Yes. Esports in India is now an officially recognized sporting and skilling sector. The industry is hiring certified coaches, analysts, referees, and tournament managers across the country.",
   points: [
-    "Government-recognized by SPEFL-SC, India's sports & fitness skills council",
+    "SPEFL-SC industry certificate, co-awarded with Gosu Academy & Bharat Esports Federation",
     "Fixed weekly hours and certified coaches who report on student progress",
     "28+ real career paths in coaching, broadcasting, event production, and analytics",
     "Scholarships & bank EMI available. Taught in Hindi and English.",
@@ -506,7 +502,7 @@ export const faq = [
   },
   {
     q: "What is the certificate actually worth?",
-    a: "It's issued by SPEFL-SC, India's apex sports & esports skills council, and maps toward the national skills framework. It's proof you trained and were assessed to a nationally accredited standard. Full NSQF credit-alignment is in progress.",
+    a: "It's an official SPEFL-SC industry certificate, co-awarded by SPEFL-SC (Sports, Physical Education, Fitness & Leisure Skills Council), Gosu Academy, and Bharat Esports Federation. It proves you trained and were assessed against structured competency benchmarks.",
   },
   {
     q: "Is it safe and structured?",

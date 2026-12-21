@@ -42,7 +42,7 @@
   letter-spacing: -0.01em;
   margin-bottom: 8px;
 }
-.seo-footer__banner-brand span {
+.seo-footer__banner-brand > span:not(.seo-footer__banner-badge) {
   color: #f59e0b;
 }
 .seo-footer__banner-badge {

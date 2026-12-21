@@ -8,10 +8,10 @@ export type CourseTrack =
   | "tournament-ops";
 
 export const COURSE_OPTIONS: { id: CourseTrack; label: string; price: string }[] = [
-  { id: "valorant", label: "Valorant Competitive Program", price: "₹10,000" },
-  { id: "bgmi", label: "BGMI Mobile Esports Program", price: "₹10,000" },
-  { id: "coaching", label: "Esports Coaching & Leadership Certification", price: "₹10,000" },
-  { id: "tournament-ops", label: "Tournament Operations & Broadcasting Track", price: "₹10,000" },
+  { id: "valorant", label: "Valorant Competitive Program", price: "₹12,000" },
+  { id: "bgmi", label: "BGMI Mobile Esports Program", price: "₹12,000" },
+  { id: "coaching", label: "Esports Coaching & Leadership Certification", price: "₹12,000" },
+  { id: "tournament-ops", label: "Tournament Operations & Broadcasting Track", price: "₹12,000" },
 ];
 
 export const INDIAN_STATES = [
@@ -133,31 +133,34 @@ export default function RegisterModal({
       trackName: COURSE_OPTIONS.find((c) => c.id === courseTrack)?.label || courseTrack,
       city: city.trim(),
       state,
+      source: "Website Waitlist",
       timestamp: new Date().toISOString(),
     };
 
     try {
-      // 1. Send to serverless API endpoint
+      // 1. Direct forward to Google Sheets webhook if configured in client environment
+      const clientSheetUrl = import.meta.env.VITE_GOOGLE_SHEET_WEBHOOK_URL;
+      if (clientSheetUrl) {
+        try {
+          // Using text/plain;charset=utf-8 prevents browser CORS preflight blocks in no-cors mode,
+          // while Google Apps Script parses e.postData.contents cleanly.
+          await fetch(clientSheetUrl, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(payload),
+          });
+        } catch (sheetErr) {
+          console.warn("Client Google Sheet forward notice:", sheetErr);
+        }
+      }
+
+      // 2. Send to serverless API endpoint (which also forwards to Google Sheets server-side)
       const res = await fetch("/api/register", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
       });
-
-      // 2. Also forward directly to Google Sheets webhook if configured in client environment
-      const clientSheetUrl = import.meta.env.VITE_GOOGLE_SHEET_WEBHOOK_URL;
-      if (clientSheetUrl) {
-        try {
-          await fetch(clientSheetUrl, {
-            method: "POST",
-            mode: "no-cors",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(payload),
-          });
-        } catch {
-          // ignore client-side CORS issues if script handled
-        }
-      }
 
       if (!res.ok && res.status !== 404) {
         // Only error if server explicitly rejected
@@ -291,7 +294,7 @@ export default function RegisterModal({
                   margin: 0,
                 }}
               >
-                Courses are launching soon. Lock in your priority seat and cohort discount at zero upfront cost.
+                Courses are launching soon. Lock in your priority seat at zero upfront cost.
               </p>
             </div>
 
@@ -316,11 +319,7 @@ export default function RegisterModal({
                 </span>
                 <div style={{ display: "flex", alignItems: "baseline", gap: "8px" }}>
                   <span style={{ fontSize: "20px", fontWeight: 700, color: "#f59e0b" }}>
-                    {selectedCourse?.price || "₹10,000"}
-                  </span>
-                  <del style={{ fontSize: "12px", color: "#64748b" }}>₹15,000</del>
-                  <span style={{ fontSize: "10px", background: "#22c55e", color: "#000", fontWeight: 700, padding: "1px 5px", borderRadius: "3px" }}>
-                    33% OFF
+                    {selectedCourse?.price || "₹12,000"}
                   </span>
                 </div>
               </div>

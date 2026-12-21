@@ -117,8 +117,8 @@ export default function Certificate({ doc }: { doc: CertificateDoc }) {
         </div>
 
         <p className="certx__fine">
-          SPEFL-SC certified at launch · NSQF credit-alignment in progress ·
-          Specimen for illustration
+          SPEFL-SC industry certificate · Issued with Gosu Academy &amp; Bharat
+          Esports Federation · Specimen for illustration
         </p>
       </div>
     </div>

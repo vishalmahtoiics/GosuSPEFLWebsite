@@ -7,3 +7,7 @@ export const INSTAGRAM_URL =
 
 export const WHATSAPP_URL =
   (import.meta.env.VITE_WHATSAPP_GROUP_URL as string) || "";
+
+export const WAITLIST_FORM_URL =
+  (import.meta.env.VITE_WAITLIST_FORM_URL as string) ||
+  "https://docs.google.com/forms/d/e/1FAIpQLSfdBLXttxq8iNwCyEfSXC1m4Wp27ShVDGjQzO3xRTusuCB83Q/viewform";

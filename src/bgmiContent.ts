@@ -10,12 +10,11 @@ export const bHero = {
   // rendered line-by-line; the gold span is applied to the second line
   headlineTop: "Become a professional",
   headlineGold: "BGMI player.",
-  sub: "India has one of the deepest BGMI talent pools on earth. What it's never had is a certified path from ranked lobbies to a real roster. Fifteen sessions of tournament-grade squad play, graded against a national framework, with the federation's pipeline waiting at the top.",
+  sub: "India has one of the deepest BGMI talent pools on earth. What it's never had is a certified path from ranked lobbies to a real roster. Fifteen sessions of tournament-grade squad play, graded against a structured competency framework, with the federation's pipeline waiting at the top.",
   ctaPrimary: "Join The Waitlist",
   ctaSecondary: "Explore Our Courses",
   lockup: ["Gosu x SPEFL", "Bharat Esports"],
-  priceShort: "₹10,000",
-  mrpShort: "₹15,000",
+  priceShort: "₹12,000",
 };
 
 // B. Credibility bar — five hard numbers.
@@ -177,7 +176,7 @@ export const bCert = {
     seal: "SPEFL",
     title: "BGMI Advanced · Certified",
     line: "Gosu Academy × SPEFL-SC. Skill Level 2 on the national ladder.",
-    fine: "SPEFL-SC certified at launch. NSQF credit-alignment in progress.",
+    fine: "SPEFL-SC industry certificate · Co-awarded with Gosu Academy & BEF.",
   },
   // Specimen document rendered by <Certificate/>.
   doc: {
@@ -253,15 +252,12 @@ export const bProof = {
 export const bPrice = {
   kicker: "Enrol",
   title: "Built for squads ready to dominate the lobby.",
-  mrp: "₹15,000",
   body:
     "Lock in inaugural cohort pricing with flexible bank-side EMI options available. Bring your whole squad to train as a unit and unlock exclusive roster savings. Less than 0.5% of Gosu students ever ask for a refund, and our inaugural cohorts are opening soon—join now to lock in priority access.",
   card: {
     title: "BGMI Advanced",
-    mrp: "₹15,000",
-    amount: "₹10,000",
+    amount: "₹12,000",
     unit: "/ season",
-    discount: "Save ₹5,000 (33% off)",
     emi: "Bank-side EMI available via partner cards",
     includes: [
       "15 live sessions · 30 hours",
@@ -274,10 +270,9 @@ export const bPrice = {
   squad: {
     tag: "Squad rate",
     title: "Enrol your four",
-    mrp: "₹60,000",
-    amount: "₹36,000",
+    amount: "₹40,000",
     unit: "/ squad (4 players)",
-    line: "Four players, one price. Save ₹4,000 versus enrolling one by one (₹9,000/player).",
+    line: "Four players, one price. Save ₹8,000 versus enrolling one by one (₹10,000/player).",
   },
   ctaPrimary: "Join The Waitlist",
   ctaSecondary: "Explore Our Courses",
@@ -286,12 +281,12 @@ export const bPrice = {
 // J. Parent mini-bridge.
 export const bParent = {
   kicker: "Show your parents",
-  title: "Fixed hours. Real coach. Nationally Accredited certificate.",
+  title: "Fixed hours. Real coach. SPEFL-SC industry certificate.",
   body:
-    "This is a fixed-schedule programme with a coach, weekly hours, and a nationally accredited certificate at the end, and BGMI skills sit inside a wider esports industry that hires coaches, analysts, and organisers, not only players.",
+    "This is a fixed-schedule programme with a coach, weekly hours, and an SPEFL-SC industry certificate at the end, and BGMI skills sit inside a wider esports industry that hires coaches, analysts, and organisers, not only players.",
   cta: "Coming Soon",
   points: [
-    "Nationally Accredited by SPEFL-SC, India's sports & fitness skills council",
+    "Official SPEFL-SC industry certificate (co-awarded with Gosu Academy & BEF)",
     "Fixed weekly hours and a named coach who reports on progress",
     "Career paths beyond playing: coaching, analysis, and event operations",
     "Flexible zero-interest EMI options with instant bank approval. Hindi & English cohorts.",
@@ -300,7 +295,7 @@ export const bParent = {
     seal: "SPEFL",
     title: "A credential, not a receipt",
     line: "Gosu Academy × SPEFL-SC, mapped toward India's national skills framework.",
-    fine: "NSQF credit-alignment in progress.",
+    fine: "Phase 1 professional industry credential.",
   },
 };
 
@@ -316,7 +311,7 @@ export const bFaq = [
   },
   {
     q: "What exactly is the certificate?",
-    a: "The Gosu Academy × SPEFL-SC BGMI Advanced certificate, issued with India's apex esports skills council (SPEFL-SC), mapped toward the national skills framework. Full NSQF credit-alignment is in progress.",
+    a: "The Gosu Academy × SPEFL-SC BGMI Advanced industry certificate, co-awarded by SPEFL-SC, Gosu Academy, and Bharat Esports Federation against seven written competencies.",
   },
   {
     q: "Is it live or recorded?",
@@ -341,4 +336,4 @@ export const bFinal = {
 };
 
 export const bDisclaimer =
-  "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC certified at launch; NSQF credit-alignment in progress. Curriculum from the Gosu Academy BGMI Advanced framework. Hindi & English · India-region servers. Map and key art © KRAFTON / PUBG — placeholder for design.";
+  "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC industry certificate. Curriculum from the Gosu Academy BGMI Advanced framework. Hindi & English · India-region servers. Map and key art © KRAFTON / PUBG — placeholder for design.";

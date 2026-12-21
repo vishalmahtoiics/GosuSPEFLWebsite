@@ -16,8 +16,7 @@ export const tHero = {
   ctaPrimary: "Join The Waitlist",
   ctaSecondary: "Explore Our Courses",
   lockup: ["Gosu x SPEFL", "Bharat Esports"],
-  priceShort: "₹10,000",
-  mrpShort: "₹15,000",
+  priceShort: "₹12,000",
 };
 
 // B. Credibility bar — five hard numbers.
@@ -193,7 +192,7 @@ export const tCert = {
     title: "Tournament Organizer · Foundation",
     lv: "Foundation",
     line: "Gosu Academy × SPEFL-SC. The first rung of India's event-operations ladder.",
-    fine: "SPEFL-SC certified at launch. NSQF credit-alignment in progress.",
+    fine: "SPEFL-SC industry certificate · Co-awarded with Gosu Academy & BEF.",
   },
   // Specimen document rendered by <Certificate/>.
   doc: {
@@ -268,15 +267,12 @@ export const tProof = {
 export const tPrice = {
   kicker: "Enrol",
   title: "Step behind the scenes and run the main stage.",
-  mrp: "₹15,000",
   body:
     "Lock in inaugural cohort pricing with flexible bank-side EMI options available. One payment, everything included. You spend the course building the artifacts tournament organizers and leagues actually look for. Inaugural cohorts are opening soon—join now to lock in priority access.",
   card: {
     title: "Tournament Organizer · Foundation",
-    mrp: "₹15,000",
-    amount: "₹10,000",
+    amount: "₹12,000",
     unit: "/ course",
-    discount: "Save ₹5,000 (33% off)",
     emi: "Bank-side EMI available via partner cards",
     statusBadge: "Coming Soon",
     includes: [
@@ -309,10 +305,10 @@ export const tParent = {
   kicker: "Show your parents",
   title: "Event management, for a recognised sport.",
   body:
-    "Esports is officially a recognised sport in India, and the 2025 online-gaming law explicitly protects tournaments: entry fees and performance prizes are legal, betting is not. This course trains the version of that job families can already name, with operations, budgets, rules, and broadcast, and a nationally accredited certificate at the end.",
+    "Esports is officially a recognised sport in India, and the 2025 online-gaming law explicitly protects tournaments: entry fees and performance prizes are legal, betting is not. This course trains the version of that job families can already name, with operations, budgets, rules, and broadcast, and an SPEFL-SC industry certificate at the end.",
   cta: "Coming Soon",
   points: [
-    "Nationally Accredited by SPEFL-SC, India's sports & fitness skills council",
+    "Official SPEFL-SC industry certificate (co-awarded with Gosu Academy & BEF)",
     "Compliance, tax basics, and safeguarding are graded competencies",
     "A real, documented event on the student's record by graduation",
     "Flexible zero-interest EMI options with instant bank approval. Hindi & English cohorts.",
@@ -321,7 +317,7 @@ export const tParent = {
     seal: "SPEFL",
     title: "A credential, not a receipt",
     line: "Gosu Academy × SPEFL-SC, mapped toward India's national skills framework.",
-    fine: "NSQF credit-alignment in progress.",
+    fine: "Phase 1 professional industry credential.",
   },
 };
 
@@ -341,7 +337,7 @@ export const tFaq = [
   },
   {
     q: "What exactly is the certificate?",
-    a: "The Gosu Academy × SPEFL-SC Certified Esports Tournament Organizer (Foundation), issued with India's apex esports skills council (SPEFL-SC). No national qualification for esports organizers exists anywhere yet; this program is built to align with India's first when it lands. NSQF credit-alignment is in progress.",
+    a: "The Gosu Academy × SPEFL-SC Certified Esports Tournament Organizer (Foundation) industry certificate, co-awarded by SPEFL-SC, Gosu Academy, and Bharat Esports Federation against seven written competencies.",
   },
   {
     q: "Will this get me a job?",
@@ -357,9 +353,9 @@ export const tFinal = {
     "Inaugural cohorts are opening soon. Join the waitlist to secure your priority enrollment, or explore our curriculum.",
   ctaPrimary: "Join The Waitlist",
   ctaSecondary: "Explore Our Courses",
-  note: "₹10,000 · Bank-side EMI available · Hindi & English · Online, live",
+  note: "₹12,000 · Bank-side EMI available · Hindi & English · Online, live",
   bg: "/tournament/final.webp",
 };
 
 export const tDisclaimer =
-  "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC certified at launch; NSQF credit-alignment in progress. Curriculum from the Gosu Academy Certified Esports Tournament Organizer (Foundation) framework. Nothing on this page is legal or tax advice. Hindi & English · Online, live. Imagery is AI-generated concept art — placeholder for launch photography.";
+  "Gosu Academy × SPEFL-SC × Bharat Esports. SPEFL-SC industry certificate. Curriculum from the Gosu Academy Certified Esports Tournament Organizer (Foundation) framework. Nothing on this page is legal or tax advice. Hindi & English · Online, live. Imagery is AI-generated concept art — placeholder for launch photography.";

@@ -267,6 +267,10 @@
   color: #f59e0b;
 }
 .c1-nav__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
   font-family: var(--font-gosu);
   font-size: 14px;
   font-weight: 800;
@@ -1185,6 +1189,7 @@
   align-items: center;
   justify-content: center;
   gap: 8px;
+  text-decoration: none;
   font-family: var(--font-gosu);
   font-weight: 800;
   font-size: 13px;

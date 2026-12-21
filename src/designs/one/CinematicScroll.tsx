@@ -6,7 +6,7 @@ import Lenis from "lenis";
 import Logo from "../../components/Logo";
 import GosuSpeflLockup from "../../components/GosuSpeflLockup";
 import SocialLinks from "../../components/SocialLinks";
-import { useRegisterModal } from "../../context/RegisterModalContext";
+import { WAITLIST_FORM_URL } from "../../lib/links";
 import ClickSpark from "../../components/fx/ClickSpark";
 import Reticle from "../../components/fx/Reticle";
 import Magnet from "../../components/fx/Magnet";
@@ -43,7 +43,7 @@ const courseShowcase = [
       "SPEFL-SC Certified",
       "Competitive Showcase",
     ],
-    desc: "A nationally accredited competitive season engineered for athletes aiming for Radiant and Tier-2 rosters. Master agent synergy, default protocols, clutch economics, and LAN-proven team systems under official master coaches.",
+    desc: "A structured competitive season engineered for athletes aiming for Radiant and Tier-2 rosters. Master agent synergy, default protocols, clutch economics, and LAN-proven team systems under official master coaches.",
     img: "/games/valorant.jpg",
     href: "/valorant",
   },
@@ -171,7 +171,6 @@ function BroadcastConsoleGraphic() {
 }
 
 function CinematicScrollInner() {
-  const { openRegisterModal } = useRegisterModal();
   const [activeCourse, setActiveCourse] = useState(0);
   // `tr` (translate) is aliased off `t` because several .map() callbacks below
   // already bind `t`/`p`/`f`/`s` to their item.
@@ -641,13 +640,14 @@ function CinematicScrollInner() {
           <div className="c1-nav__end">
             <LangToggle />
             <Magnet padding={50} strength={4}>
-              <button
-                type="button"
+              <a
                 className="c1-nav__cta"
-                onClick={() => openRegisterModal()}
+                href={WAITLIST_FORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 Join The Waitlist
-              </button>
+              </a>
             </Magnet>
           </div>
         </div>
@@ -696,13 +696,14 @@ function CinematicScrollInner() {
               </a>
             </Magnet>
             <Magnet padding={70} strength={4}>
-              <button
-                type="button"
+              <a
                 className="c1-btn c1-btn--ghost"
-                onClick={() => openRegisterModal()}
+                href={WAITLIST_FORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 Join The Waitlist
-              </button>
+              </a>
             </Magnet>
           </div>
           {hero.badges && (
@@ -739,12 +740,12 @@ function CinematicScrollInner() {
         <div className="c1-ticker__track">
           <span className="c1-ticker__item"><span className="c1-ticker__dot" /> VALORANT PRO TRACK <span className="is-gold">★</span></span>
           <span className="c1-ticker__item"><span className="c1-ticker__dot" /> BHARAT ESPORTS FEDERATION ALLIANCE <span className="is-gold">★</span></span>
-          <span className="c1-ticker__item"><span className="c1-ticker__dot" /> SPEFL-SC ACCREDITED COHORTS <span className="is-gold">★</span></span>
+          <span className="c1-ticker__item"><span className="c1-ticker__dot" /> SPEFL-SC CERTIFIED COHORTS <span className="is-gold">★</span></span>
           <span className="c1-ticker__item"><span className="c1-ticker__dot" /> BGMI TACTICAL ATHLETE TRACK <span className="is-gold">★</span></span>
           <span className="c1-ticker__item"><span className="c1-ticker__dot" /> TOURNAMENT OPERATIONS CREDENTIAL <span className="is-gold">★</span></span>
           <span className="c1-ticker__item"><span className="c1-ticker__dot" /> VALORANT PRO TRACK <span className="is-gold">★</span></span>
           <span className="c1-ticker__item"><span className="c1-ticker__dot" /> BHARAT ESPORTS FEDERATION ALLIANCE <span className="is-gold">★</span></span>
-          <span className="c1-ticker__item"><span className="c1-ticker__dot" /> SPEFL-SC ACCREDITED COHORTS <span className="is-gold">★</span></span>
+          <span className="c1-ticker__item"><span className="c1-ticker__dot" /> SPEFL-SC CERTIFIED COHORTS <span className="is-gold">★</span></span>
           <span className="c1-ticker__item"><span className="c1-ticker__dot" /> BGMI TACTICAL ATHLETE TRACK <span className="is-gold">★</span></span>
           <span className="c1-ticker__item"><span className="c1-ticker__dot" /> TOURNAMENT OPERATIONS CREDENTIAL <span className="is-gold">★</span></span>
         </div>
@@ -791,13 +792,18 @@ function CinematicScrollInner() {
         </div>
         <div className="c1-action-bar" data-reveal>
           <div className="c1-action-bar__info">
-            <div className="c1-action-bar__title">Direct Pro Scouting & Accredited Diplomas</div>
+            <div className="c1-action-bar__title">Direct Pro Scouting & Industry Certificates</div>
             <div className="c1-action-bar__sub">Choose Player Mastery or Esports Operations. Reserve priority admission for the upcoming inaugural batch.</div>
           </div>
           <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
-            <button type="button" className="c1-btn c1-btn--gold" onClick={() => openRegisterModal()}>
+            <a
+              className="c1-btn c1-btn--gold"
+              href={WAITLIST_FORM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Join The Waitlist
-            </button>
+            </a>
             <a className="c1-btn c1-btn--ghost" href="#titles">
               Explore Our Courses
             </a>
@@ -811,7 +817,7 @@ function CinematicScrollInner() {
           <div className="c1-courses-head-bar">
             <div className="c1-courses-head">
               <span className="c1-courses-kicker">WHAT WE DO</span>
-              <h2 className="c1-courses-title">Nationally Accredited Esports Tracks</h2>
+              <h2 className="c1-courses-title">SPEFL-SC Certified Esports Tracks</h2>
             </div>
 
             {/* Tactical Course Switcher Tabs */}
@@ -858,13 +864,14 @@ function CinematicScrollInner() {
                       <Link className="c1-showcase-btn-outline" to={cur.href}>
                         Explore Our Courses
                       </Link>
-                      <button
-                        type="button"
+                      <a
                         className="c1-showcase-btn-primary"
-                        onClick={() => openRegisterModal(cur.title)}
+                        href={WAITLIST_FORM_URL}
+                        target="_blank"
+                        rel="noopener noreferrer"
                       >
                         Join The Waitlist →
-                      </button>
+                      </a>
                     </div>
                   </div>
                   <div className="c1-showcase-card__visual">
@@ -903,7 +910,7 @@ function CinematicScrollInner() {
       {/* ───────── PARTNERSHIP (moat) ───────── */}
       <section className="c1-part" id="partnership">
         <span className="c1-watermark" aria-hidden>
-          SOVEREIGN
+          ALLIANCE
         </span>
         <div className="c1-part__head" data-reveal>
           <div className="c1-part__head-title">
@@ -940,7 +947,7 @@ function CinematicScrollInner() {
           <div className="c1-foundation-pillars" data-stagger>
             <div className="c1-foundation-pillars__intro">
               <span className="c1-kicker">STRATEGIC FOUNDATIONS</span>
-              <h3>Sovereign Pillars of the National Esports Framework</h3>
+              <h3>Core Pillars of the National Esports Alliance</h3>
             </div>
             <div className="c1-foundation-pillars__grid">
               {partnership.foundationPillars.map((fp) => (
@@ -994,16 +1001,17 @@ function CinematicScrollInner() {
               <div className="c1-method__cta-info">
                 <span className="c1-live-badge">ADMISSIONS OPEN</span>
                 <div className="c1-method__cta-title">Ready to Begin Your Esports Trajectory?</div>
-                <div className="c1-method__cta-sub">Join national cohorts or explore accredited syllabus modules.</div>
+                <div className="c1-method__cta-sub">Join inaugural cohorts or explore structured syllabus modules.</div>
               </div>
               <div className="c1-method__cta-actions">
-                <button
-                  type="button"
+                <a
                   className="c1-btn c1-btn--gold"
-                  onClick={() => openRegisterModal()}
+                  href={WAITLIST_FORM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
                   Join The Waitlist
-                </button>
+                </a>
                 <a className="c1-btn c1-btn--ghost" href="#titles">
                   Explore Our Courses
                 </a>
@@ -1133,9 +1141,14 @@ function CinematicScrollInner() {
             <div className="c1-action-bar__sub">Join athletes training under India's official national esports framework.</div>
           </div>
           <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
-            <button type="button" className="c1-btn c1-btn--gold" onClick={() => openRegisterModal()}>
+            <a
+              className="c1-btn c1-btn--gold"
+              href={WAITLIST_FORM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Join The Waitlist
-            </button>
+            </a>
             <a className="c1-btn c1-btn--ghost" href="#titles">
               Explore Our Courses
             </a>
@@ -1209,13 +1222,14 @@ function CinematicScrollInner() {
           </div>
           <div style={{ display: "flex", gap: "14px", marginTop: "24px", flexWrap: "wrap" }}>
             <Magnet padding={80} strength={3}>
-              <button
-                type="button"
+              <a
                 className="c1-btn c1-btn--gold"
-                onClick={() => openRegisterModal()}
+                href={WAITLIST_FORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 Join The Waitlist
-              </button>
+              </a>
             </Magnet>
             <a className="c1-btn c1-btn--ghost" href="#titles">
               Explore Our Courses

@@ -105,6 +105,7 @@
   align-items: center;
   justify-content: center;
   gap: 10px;
+  text-decoration: none;
   font: inherit;
   font-family: var(--font-display);
   font-weight: 600;

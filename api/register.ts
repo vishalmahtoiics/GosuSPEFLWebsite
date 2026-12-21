@@ -42,18 +42,22 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       return res.status(400).json({ error: "Invalid email format" });
     }
 
+    const trackName = (req.body as any).trackName || courseTrack;
     const record = {
       timestamp: new Date().toISOString(),
       fullName: fullName.trim(),
       phone: phone.trim(),
       email: email.trim().toLowerCase(),
       courseTrack: courseTrack.trim(),
+      trackName: typeof trackName === "string" ? trackName.trim() : courseTrack.trim(),
       city: city.trim(),
       state: state.trim(),
+      source: (req.body as any).source || "Website Waitlist",
     };
 
     // 1. Forward to Google Sheets if Webhook URL is configured
-    const googleSheetWebhook = process.env.GOOGLE_SHEET_WEBHOOK_URL;
+    const googleSheetWebhook =
+      process.env.GOOGLE_SHEET_WEBHOOK_URL || process.env.VITE_GOOGLE_SHEET_WEBHOOK_URL;
     let googleSheetSynced = false;
 
     if (googleSheetWebhook) {
@@ -62,9 +66,12 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify(record),
+          redirect: "follow",
         });
         if (sheetRes.ok) {
           googleSheetSynced = true;
+        } else {
+          console.warn("Google Sheet webhook returned status:", sheetRes.status);
         }
       } catch (sheetErr) {
         console.error("Error forwarding to Google Sheet Webhook:", sheetErr);
